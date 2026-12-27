@@ -1,7 +1,26 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
 <head>
-    <meta name="referrer" content="no-referrer" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>对某校部分回忆 | QAQ</title>
+<link rel="icon" href="/avatar.jpg" type="image/jpeg">
+<script>
+(() => {
+  const html = document.documentElement;
+  const hour = new Date().getHours();
+  html.dataset.theme = hour >= 6 && hour < 18 ? 'light' : 'dark';
+  try {
+    const theme = localStorage.getItem('qaq-theme');
+    if (theme === 'light' || theme === 'dark') html.dataset.theme = theme;
+    if (localStorage.getItem('prts-fx') === '0') html.classList.add('still');
+    if (localStorage.getItem('qaq-post') === 'compact') html.classList.add('compact');
+    if (localStorage.getItem('qaq-post') === 'full') html.classList.remove('compact');
+  } catch {}
+})();
+</script>
+<link rel="stylesheet" href="/css/style.css">
 <script>
 window.MathJax = {
   tex: {
@@ -12,140 +31,33 @@ window.MathJax = {
 };
 </script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-<meta charset="UTF-8">
-<title>对某校部分回忆 | QAQ</title>
-<link rel="icon" href="/avatar.jpg" type="image/jpeg">
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/atom-one-dark.min.css" crossorigin="anonymous">
-<link rel="stylesheet" href="/css/style.css">
-<script>try{if(localStorage.getItem('prts-fx')==='0')document.documentElement.classList.add('prts-fx-off');}catch(e){}</script>
-
-<meta name="generator" content="Hexo 8.1.1"></head>
-<body data-hexo-root="/">
-
-<canvas id="global-bg-particles" aria-hidden="true"></canvas>
-
-
-<header class="terminal-nav">
-    <a href="/" class="nav-logo">QAQ</a>
-    <nav class="nav-menu">
-        <a href="/" class="nav-item"><span class="nav-en">INDEX</span><span class="nav-cn">首页</span></a>
-        <a href="/archives/" class="nav-item"><span class="nav-en">ARCHIVES</span><span class="nav-cn">归档</span></a>
-        <a href="/tags/" class="nav-item"><span class="nav-en">TAGS</span><span class="nav-cn">标签</span></a>
-        <a href="/essay-archive/" class="nav-item"><span class="nav-en">TIMELINE</span><span class="nav-cn">月档</span></a>
-        <a href="/about/" class="nav-item"><span class="nav-en">PROFILE</span><span class="nav-cn">自述</span></a>
-    </nav>
+<script defer src="/lib/blog.js"></script>
+</head>
+<body id="top" data-view="post">
+<a href="#main" class="skip">跳到正文</a>
+<div class="landscape" aria-hidden="true"></div>
+<header class="sky">
+  <div class="identity">
+    <a href="/about/" aria-label="snowsant 的自述" class="portrait"><img src="/avatar.jpg" width="36" height="36" alt=""></a>
+    <a href="/" class="brand">QAQ</a><a href="/about/" class="signature">snowsant</a>
+  </div>
+  <nav class="menu" aria-label="主导航"><a href="/">首页</a><a href="/archives/">归档</a><a href="/tags/">标签</a><a href="/essay-archive/">月档</a><a href="/about/">自述</a></nav>
+  <div class="tools">
+    <button id="open-search" aria-label="搜索文章" title="搜索文章 ( / )" aria-haspopup="dialog" aria-controls="search" aria-keyshortcuts="/"><svg class="icon i-search" aria-hidden="true"><use href="/art/icons.svg#search"/></svg><span>搜索</span></button>
+    <span class="divider"></span>
+    <button id="open-player" aria-label="音乐播放器" title="音乐播放器" aria-haspopup="dialog" aria-controls="player"><svg class="icon i-music" aria-hidden="true"><use href="/art/icons.svg#music"/></svg></button>
+    <button id="effects" aria-label="星光动效" title="星光动效" aria-pressed="true"><svg class="icon i-stars" aria-hidden="true"><use href="/art/icons.svg#stars"/></svg></button>
+    <button id="theme" aria-label="切换昼夜" title="切换昼夜"><svg class="icon i-moon" aria-hidden="true"><use href="/art/icons.svg#moon"/></svg><svg class="icon i-sun" aria-hidden="true"><use href="/art/icons.svg#sun"/></svg></button>
+  </div>
 </header>
-
-<aside class="sidebar">
-    <div class="sidebar-content" style="position: relative; z-index: 2; width: 100%; height: 100%;">
-        <div class="sidebar-scroll">
-    <div class="avatar-box"><img src="/avatar.jpg" alt="Avatar"></div>
-    <h2 class="sidebar-title">snowsant</h2>
-
-    
-    
-    <div class="sidebar-social-row">
-        
-        <a class="sidebar-bili-link" href="https://space.bilibili.com/398617002" target="_blank" rel="noopener noreferrer" title="哔哩哔哩空间" aria-label="哔哩哔哩空间">
-            <svg class="sidebar-bili-svg" viewBox="0 0 24 24" width="32" height="32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <rect width="24" height="24" rx="5" fill="#FB7299"/>
-                <path fill="#fff" d="M8.5 9.2h7v5.6h-7V9.2zm1.3 1.3v3h4.4v-3H9.8z" opacity=".95"/>
-                <path fill="#fff" d="M9.2 7.3l.9 1.2h3.8l.9-1.2H12l-.4.6h-.8l-.4-.6H9.2z"/>
-            </svg>
-        </a>
-        
-        
-        <a class="sidebar-mail-link" href="mailto:h1195362230@gmail.com" title="发邮件" aria-label="发邮件到 h1195362230@gmail.com">
-            <svg class="sidebar-mail-svg" viewBox="0 0 24 24" width="32" height="32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <rect width="24" height="24" rx="5" fill="rgba(0,212,255,0.25)"/>
-                <path fill="none" stroke="currentColor" stroke-width="1.4" d="M4.5 7.5h15v10h-15z"/>
-                <path fill="none" stroke="currentColor" stroke-width="1.4" d="M4.5 7.5L12 13l7.5-5.5"/>
-            </svg>
-        </a>
-        
-    </div>
-    
-
-    
-<section class="sidebar-block game-ids-block">
-    <div class="game-ids-list">
-        
-        
-        <div class="game-id-card">
-            <div class="game-id-icon" aria-hidden="true">
-                
-                <img src="/icons/arknights-icon.png" alt="" />
-                
-            </div>
-            <div class="game-id-body">
-                <div class="game-id-title">明日方舟</div>
-                <div class="game-id-nick">抢不到音律退坑了#8809</div>
-                <div class="game-id-meta">
-                    
-                    <span class="game-id-uid">UID 223458022</span>
-                    <button type="button" class="game-id-copy" data-copy="223458022" title="复制 UID">⧉</button>
-                    
-                    <span class="game-id-server">官服</span>
-                </div>
-            </div>
-        </div>
-        
-        <div class="game-id-card">
-            <div class="game-id-icon" aria-hidden="true">
-                
-                <img src="/icons/endfield-icon.png" alt="" />
-                
-            </div>
-            <div class="game-id-body">
-                <div class="game-id-title">终末地</div>
-                <div class="game-id-nick">magina1</div>
-                <div class="game-id-meta">
-                    
-                    <span class="game-id-uid">UID 1859761269</span>
-                    <button type="button" class="game-id-copy" data-copy="1859761269" title="复制 UID">⧉</button>
-                    
-                    <span class="game-id-server">官服</span>
-                </div>
-            </div>
-        </div>
-        
-    </div>
-</section>
-
-
-
-    <section class="sidebar-block">
-        <h3 class="sidebar-section-title">搜索</h3>
-        <form class="sidebar-search-form" id="sidebar-search-form" action="javascript:;" role="search">
-            <div class="search-row">
-                <input type="search" id="local-search-input" class="search-input" placeholder="标题 / 正文关键词…" autocomplete="off" aria-label="搜索文章">
-                <button type="submit" class="search-submit" id="local-search-btn">找找看</button>
-            </div>
-        </form>
-        <div class="search-results" id="local-search-results" hidden></div>
-    </section>
-
-    <section class="sidebar-block">
-        <h3 class="sidebar-section-title">常用链接</h3>
-        <nav class="sidebar-links" aria-label="常用链接">
-            <a href="/archives/">归档</a>
-            <a href="/tags/">全部标签</a>
-            <a href="/essay-archive/">随笔档案</a>
-        </nav>
-    </section>
-</div>
-
-    </div>
-</aside>
-
-<main class="main-content">
-    <article class="post-detail">
-    <h1 class="post-detail-title">对某校部分回忆</h1>
-    <div class="post-meta">
-        DATE: 2024-01-18
-    </div>
-    <div class="post-content">
+<main id="main" class="paper" tabindex="-1">
+  <div class="mist" aria-hidden="true"><div></div></div>
+<article class="reading">
+<header class="byline">
+  <h1>对某校部分回忆</h1>
+  <div><time datetime="2024-01-18">2024.01.18</time></div>
+</header>
+<div class="post-content">
         <div class="hbe hbe-container" id="hexo-blog-encrypt" data-wpm="密码错误，请重试。" data-whm="OOPS, these decrypted content may changed, but you can still have a look.">
   <script id="hbeData" type="hbeData" data-hmacdigest="58ef1c1c7478da7d441ec249a27aabd901833e212773b744bbc406c4a4c2dee9">b7a6b84223020765e7db67b12a7152e7246416863eab234df4cf3a830eeeda890be98e8880ff4e9652cdad271fe5b0681b5fd2d80a54ef9ea974907b838d3eacbbdfd1c3c837839aca20bac8abd0555ac789a38af5ab87a213e9c95dcafd4a9517459e37e5c2e30da865fafef52f3508a47f6a28836135523a9db8f02b642695d37574ff07711907080c557d824d1f0183c398ec38f6c233e0b2f4ca59542c8061ffa0bcb81bd9d2c1f849ebc49ec3230ef9e57bafdc68f66a5fe1f6bb7fce36f4598339c16a87cbe0fbf37389352e3a2a2e735946ab456de28e10f902bcd300bb05f7d563d60ede52fb902e9e918d064ec6f485b6fbce1417fb83caa74fd322ed6cd105ef6a89fdd5178bad2e4b7b692eaf604c139becd8b4a9be2c091c19f4a449dd3057da108d61c782e0a38a4f24aa393c7829103b7e8550595b3a99125c6772cb3c2f0d4c1dbb46b30215343505f00fdb987910e26ae7a4a4dad0f5ba4df8e135ccd9219b6b6e0fb994b84ee9a2177d4267c6eb9b76198a8ad75a3e10b99d4ba92e8d250f07bcd0df73bc775d3bbddd776052095a46691d39aa9bd40d5cf5581e3545194babcf89ae6c12dcc0bdc487137f73702feefe3b51c474b7bbde487c6a1a69c5cf86f59023346b74300cdc0e7300eda71537c844336c51da283ef413271fe790fca123f54afb2f86aeba92e63292ae18889a8ab485ae554cffb502c6817dd1fa32f9604b3f6bfb0b1c0ea71559039050507948af8d9b544f70f0eea8fcd20ba19df3ceb7767eb12590f8dadbd6ebff9cccd8ed16d30b78af3a72cc135dac0bce6b9e93ef0d7c93f813b60bea825566da94f2128bfd73752a050777347a9d5bfa6125ad1eae216c319391fcfacf9a5d058ba1199b4e184a3a8f8e5dfef63c9cbedf737551d427f589c0e64680237718a79c8ca980810f4447dd5bc438e82e46c5acd45aaded937a13105aca06c8bffb1a0244508567aee5caf22abb3f01ad165c651cd367d33475d5342817e81196c3467e3d3d850e12ef48656c560790df02e580e0ad8a65bf723555807a3ccf34350f72b08ef303105096a4edd2638f6690f9767cf11a9bb02080950ef2ff704579c20fc41a7618a16466fc6d463c40dd00136503156901688df6ad2413010fd74ffa69f87e0dea8d7b67bf95e16b9bf78a7c5b48e04bcac2a8495ad15e4dfd72f1c250a2421ea63b27682145607b7aabace765447da119182f0a04e679a71b526a9359ac27a010803aa613e10df3c878771b0a2164b2ee15baaaa464d5b8ba480b2dceacc002dab8f23a9a1964322e9bcb4bbd5b0aaf542ffe54aedae6c00bcbaba3c59f6dcaefef4703c8f4c01d34056e74926253fbc2201bcab2e89c7a9b9be19bb07fd1c9416d9b7337d79e020f3b37445fc4c36e9cb0285c2084897ba83a56f5109885dcbf62e51d1db3119a5661b25ec6bafdb6426fee33dccb74f825ca03c55d9db871f85ca16dd7db996bdd79f55d12b90316f13c86be69ed1b425e904a6c6c2b5a56be13ad9de21a1d2006748dcb4d4663a67fb84f3689b3e5097309cb55bb0612dcec7afbd3c7e35ed4a01c50748e2ed00d784db315ff92f2d264aff7d55687b766edbaa1a6a32a16679257b6018fb685f90902c5f086389f67f1a53729a3cd24b75ddfee7712bc474c535ae217a9a72b4b01bc9bc61d8b27fac53fb87c0300372635cd0d233fe569f071583baa449d6bd6f791f319ef6f9bd96cce7ba0cd4cf817e72985744f1468a7397f84e1bfda2389dfdb980c0be0f190ece3ed8005a4c4526cc0899baa0d6611b466ba673499dfb2d5957b0f740d8fe4ff897c3a6a137d61f9bfba2803280a278a112fdc59063b2563dc8b86370d47dcb6dab91a1c85ed1ce3f0c71d2a9884588ba83b0e32d82915f6871f8bfbdc464ba618e0ad660cd88bd0924240b7b1b476e3308e6adf704b12b11745f4d1901ed63aa95461efdd1a1676c9a058db67d8d0f12e09a93db3f39bcc1d4e50ad2cd2221866b9ad34faa764de92a225850ec601a829c90396f31ac44273eaac2e645db810e2feea01241db4067818ca145a4b3840c628069813b042e5dcff46db066b3bd1ff6e65277ceb757a5654d8a604b12be20fd5b62bdbb4bd93edf5d884648e445440d24b443d6dbf89e6e0eb764e2d0dec6933546664ca64025d2fa2314da2a42d26b30d84d45eb7b232a6926d042432ef0d9ff4b61803d3eed73c66ece43486085787bc5884b87fbc85ca592a52ad51600d9c16dbd9246fdd11892f7a19491a9a5cdb026b4c0909f75a5058a3230956cfef81aa7ae3984cbad2477ededb19b15ee59e577c21e7339b30bc16c9652a6468814324d691e9434e04564ecc9d7761d4c1d45835a687bd8ff5dd6584262732b72aa3bf5edc782add6cf87adc4c745256842f4248ec6955ad02511ebd77e96f6754fe42584ce470298c3544c162dc11c0f71bb686bf45a17c6e1e5ac09e98cd3236f500aa0a2f0bb276dad68407b482830cb7a4cee505631de49a323fe3750a8502210fae4e72bc700d5d3c82f08ba278cc80870fbfe12ea9c67b60486208cee3b5a24e208fe147abd8cfbcc623a31faa8c428f93f1478e3fbea0252be8f57add5570a877ff97b42702c4b85706d13404f8f7c0a4eeb51e208665bc6173331be4d42959ca8876a11e756dac4bba7dc30035675b0cf8935c64a0d39562bb5487414c731f64f70ada1df1f4d6b8246bf04f285a50a3aacc3042287756f21ad3a688c9827982bca9c2c35e34d891851fe3c848366d179b8882328350827ec64cbbb0f6f57507e9e00d31b41a80379beb75a2d61b322654a44365811d3801ea9a9f9a76189ed2c1564d5d58872d0ed0a78b3da8c94bac8151768f25f47bd0c4e5a3d0e2ddc6f3fa27e271e2467128723d290ec102d7cdd8c66625f3263faa24dd5ff84a74454a7f66cd2c8777fd8a0d6d9fb7db598ab47a38e9e9486ad147f8f201cadff2db4ff92c30b14b9dfe5864289d76a31e600d3974e7dc9940acd303e3c80b67bb279f9423ef3e8dcc098e51ae43a7908acf6f31817ede2156fd7b88a495efa91d4565bd9cb4f23a189288a01f1bd6580c71bd8e1fc44ea61e94270511208b667bc58101064293717bd4f75ce296e5dbed1233d52c66f7717163e26eb470d4f23393182895daf5ee19ba4438578f3f4d6d85da7a45cb42641d63052a3d6caa01c86fa44346c81719516bef2d2ce3f4bb1f4460c3ecb700767c74b6f645ea0ae55f3c763c210f751dcb59d239ead1c0ce73c35edb27f3cd1413f981d7deb02274df1f9569c2458cc877f11f9611a13be34ea1a89aacbfafa309ee086863d296ddd4e651482bc4b0243a83e61adc97acd696a3a02e703d1acfdd8972534e5fc0ef72b5226f78a74101de18dff61ed24b5df0808354eeacc7c5ab15492533e57e34a6e316357b0140be770cfc0c8a10f6cfc7b78a2fd23d3d2241fdae925b781e23dfa620c4cf4b67b365099b0df2bcaa82fdb2ddfc3d38c502345318870e6919565d7c5ca02d884b9253f3be0576cec6f1c7641f1b0ed5e33bc26f384ea9336ea575bb0a7c550dad10cf2d5e468b168b14dddb9c144f32b8aeca2694d4726d7597c51b46f2cb922f8217557b84ff74929f1acbb86dcc7686a853370948c413f1a7b382941960ac28079a324f1067d4a47f896672cd7ac1a36c8dd823e39c789a89f9cefea1843a30e8883166f608702317b6f14924fc900a2f0daa339fd73cf97db57489ac305274c96b1419ef3b91bf57acfba01aaf879f807dc93462c990b014ada6cbee6999525a9954dca15f15a7cd65aec7b322c76f203d8d2969c040b02c917048b2cdd9797f28950fbe488339cf30a6b846b7fffc89dba494731bff375e0ed4fbf7ee46b654753930589f2c40f0a069b6fa196c88d00ded3d795dbbea28ba93dbae04e6a92f65eb4c23ef2d83f459e8a2ea65c8535b447823e1d5231913fd72d1eb023dfedacee8f9f3ec813030fe0023f70d6288b8fbf4d5a2ce27a1cd272e6b8d66f3373dab8b3dbaa48ebea0b65d26af0b8ee6fbaf425183ee90dbe641f28f55689bc05236e858205feb2c226856da3959e091e905cad4e7f5d9c50fe39e8e841e2a5eb1987de83bd69954a4a899d725639a66fecb96607299c3486e0043650237d6d132b9bf41227a5dab5b83d7db94b62d426a843924bcee27779972ee5e5d673b53fd36d742ce753ccd240a3e4fe4f760a22cf8cec0e637096f506babf1f71011753616d220f5cda55e62061850114262f066437e9df4126c6c124bde1ff2edef03b480a9779f956d9378c7e186524a9fb2d6d4070e459919fb211c863fb444aff395bd329a7663b833453bde1e18b35bf9d610db9a4da772a7a18cf36374d82bf27c19eaf6b69be1b001f1cc8ed2cdb0dbbeee342b43648b1ff6158aea89fd084d484a87592bcac363e89ae8f95b38aae53a543ff8c5fe9109a0e163b30076eeaebf7e9c0e27fc9ac33cc5eb2c5fac166242e785b346e104002ae629bd28cf4e879c29f6ce369b7669cea40b590815ab5bbd4404de5614772fef5156f57abdcfbedbc32f614046744683538fc6817cf09c18a8fc8cbbad7ef581dee51baa9aca8e02eb26e7d070c256862316f2f79b2a3ad92249001797cfaea218d2ec0dea28978eb625a67dc5ffacf52d7cb12d78fa031fb06ce70e79b75724d79b7abe2c5b8c704878ff6f</script>
   <div class="hbe hbe-content">
@@ -159,7 +71,7 @@ window.MathJax = {
 </div>
 <script data-pjax src="/lib/hbe.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">
     </div>
-    
+<nav class="nearby" aria-label="相邻文章"><span></span><a href="/2024/01/18/随便写写/"><small>下一篇</small>随便写写</a></nav>
 <section class="post-comments" aria-label="评论">
     <h2 class="post-comments-title">评论</h2>
     <div class="giscus"></div>
@@ -180,698 +92,35 @@ window.MathJax = {
         crossorigin="anonymous"
         async>
 </script>
-
-
 </article>
-
+  <footer class="colophon">
+    <span>© snowsant</span>
+    <div class="contacts">
+      <a href="https://space.bilibili.com/398617002" target="_blank" rel="noopener noreferrer">哔哩哔哩</a><a href="mailto:h1195362230@gmail.com">邮箱</a>
+      <a href="/comments/">留言</a>
+    </div>
+    <a href="#top" class="to-top">回到顶部<svg class="icon i-up" aria-hidden="true"><use href="/art/icons.svg#up"/></svg></a>
+  </footer>
 </main>
-
-<div class="prts-fab-stack" id="prtsFabStack">
-<div class="fab-container open" id="fabContainer">
-    <div class="fab-menu">
-        <div class="fab-btn sub" id="btnTheme" title="切换环境感知">◐</div>
-        <div class="fab-btn sub" id="btnFx" title="动效与背景粒子（开/关）">✦</div>
-        <div class="fab-btn sub" id="btnMusic" title="音频终端">♫</div>
-    </div>
-    <div class="fab-btn fab-main" id="btnMain" style="transform: rotate(45deg)">⧉</div>
-    <div class="music-panel" id="musicPanel">
-    <div class="mp-header">AUDIO TERMINAL //</div>
-    <div class="mp-title" id="mpTitle">选择曲目...</div>
-    
-    <div class="mp-progress-container">
-        <span id="mpTimeCurrent">00:00</span>
-        <input type="range" class="mp-progress-bar" id="mpProgressBar" value="0" min="0" max="100">
-        <span id="mpTimeTotal">00:00</span>
-    </div>
-
-    <div class="mp-volume-row" title="音量">
-        <span class="mp-volume-label">VOL</span>
-        <input type="range" class="mp-volume-bar" id="mpVolumeBar" min="0" max="1" step="0.02" value="0.85" aria-label="音量">
-    </div>
-    
-    <div class="mp-controls">
-        <button class="mp-btn" id="mpPrev">⏮</button>
-        <button class="mp-btn play-btn" id="mpPlayPause">▶</button>
-        <button class="mp-btn" id="mpNext">⏭</button>
-    </div>
-    
-    <ul class="mp-playlist" id="mpPlaylistUI">
-        </ul>
-</div> 
-</div>
-<div class="logo-corner" id="logoCorner" aria-hidden="true">
-    <canvas id="particle-canvas"></canvas>
-</div>
-</div>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-    console.log("PRTS: System Booting...");
-
-    let hexoRoot = (document.body.getAttribute('data-hexo-root') || '/').trim();
-    if (!hexoRoot.startsWith('/')) hexoRoot = '/' + hexoRoot;
-    if (!hexoRoot.endsWith('/')) hexoRoot += '/';
-
-    const fxOff = document.documentElement.classList.contains('prts-fx-off');
-
-    (function markLowFx() {
-        if (fxOff) return;
-        const u = navigator.userAgent || '';
-        const safari = /safari/i.test(u) && !/chrome|android|crios|fxios|edgios/i.test(u);
-        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (safari || reduced) document.documentElement.classList.add('prts-lowfx');
-    })();
-
-    const prtsLowFx = document.documentElement.classList.contains('prts-lowfx');
-
-    // ================= 0. 侧栏本地搜索 =================
-    const searchInput = document.getElementById('local-search-input');
-    const searchBtn = document.getElementById('local-search-btn');
-    const searchForm = document.getElementById('sidebar-search-form');
-    const searchResults = document.getElementById('local-search-results');
-    let searchData = null;
-
-    function stripHtml(s) {
-        return (s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-    }
-
-    function escHtml(s) {
-        const d = document.createElement('div');
-        d.textContent = s == null ? '' : String(s);
-        return d.innerHTML;
-    }
-
-    function runSearch(q) {
-        if (!searchResults || !searchData) return;
-        const query = (q || '').trim().toLowerCase();
-        if (!query) {
-            searchResults.hidden = true;
-            searchResults.innerHTML = '';
-            return;
-        }
-        const hits = [];
-        for (let i = 0; i < searchData.length && hits.length < 40; i++) {
-            const item = searchData[i];
-            const title = (item.title || '').toLowerCase();
-            const body = stripHtml(item.content || '').toLowerCase();
-            if (title.includes(query) || body.includes(query)) hits.push(item);
-        }
-        searchResults.hidden = false;
-        if (!hits.length) {
-            searchResults.innerHTML = '<div class="search-empty">没有找到匹配的文章</div>';
-            return;
-        }
-        searchResults.innerHTML = hits.slice(0, 24).map(item => {
-            const u = String(item.url || '#').replace(/"/g, '');
-            const snip = escHtml(stripHtml(item.content || '').slice(0, 80));
-            const title = escHtml(item.title || '无标题');
-            return '<a class="search-hit" href="' + u + '">' + title +
-                (snip ? '<small>' + snip + '…</small>' : '') + '</a>';
-        }).join('');
-    }
-
-    fetch(hexoRoot + 'search.json', { credentials: 'same-origin' }).then(r => {
-        if (!r.ok) throw new Error('search.json');
-        return r.json();
-    }).then(data => {
-        searchData = data;
-    }).catch(() => {
-        if (searchResults) {
-            searchResults.hidden = false;
-            searchResults.innerHTML = '<div class="search-empty">搜索索引未生成，请先执行 hexo generate</div>';
-        }
-    });
-
-    let searchTimer;
-    if (searchInput) {
-        searchInput.addEventListener('input', () => {
-            clearTimeout(searchTimer);
-            searchTimer = setTimeout(() => runSearch(searchInput.value), 200);
-        });
-    }
-    if (searchForm) {
-        searchForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            runSearch(searchInput ? searchInput.value : '');
-        });
-    }
-    if (searchBtn) {
-        searchBtn.addEventListener('click', (e) => {
-            e.preventDefault();
-            runSearch(searchInput ? searchInput.value : '');
-        });
-    }
-
-    // ================= 1. UI 中枢系统 (FAB 控制) =================
-    const fabContainer = document.getElementById('fabContainer');
-    const btnMain = document.getElementById('btnMain');
-    const musicPanel = document.getElementById('musicPanel');
-
-    if (btnMain && fabContainer) {
-        btnMain.addEventListener('click', () => {
-            fabContainer.classList.toggle('open');
-            btnMain.style.transform = fabContainer.classList.contains('open') ? 'rotate(45deg)' : 'rotate(0)';
-            if (!fabContainer.classList.contains('open') && musicPanel) {
-                musicPanel.classList.remove('active');
-            }
-        });
-    }
-
-    const btnFx = document.getElementById('btnFx');
-    if (btnFx) {
-        if (fxOff) btnFx.classList.add('fab-inactive');
-        btnFx.addEventListener('click', () => {
-            try {
-                const offNow = document.documentElement.classList.contains('prts-fx-off');
-                if (offNow) {
-                    document.documentElement.classList.remove('prts-fx-off');
-                    localStorage.setItem('prts-fx', '1');
-                } else {
-                    document.documentElement.classList.add('prts-fx-off');
-                    localStorage.setItem('prts-fx', '0');
-                }
-            } catch (e) { /* ignore */ }
-            window.location.reload();
-        });
-    }
-
-    document.querySelectorAll('.game-id-copy').forEach(btn => {
-        btn.addEventListener('click', () => {
-            const t = btn.getAttribute('data-copy') || '';
-            if (!t) return;
-            navigator.clipboard.writeText(t).then(() => {
-                const o = btn.textContent;
-                btn.textContent = '✓';
-                setTimeout(() => { btn.textContent = o; }, 1200);
-            }).catch(() => {});
-        });
-    });
-
-    const btnTheme = document.getElementById('btnTheme');
-    let currentTheme = 'dark';
-    function setTheme(theme) {
-        currentTheme = theme;
-        document.body.setAttribute('data-theme', theme);
-    }
-    function autoTheme() {
-        const hour = new Date().getHours();
-        setTheme((hour >= 6 && hour < 18) ? 'light' : 'dark');
-    }
-    autoTheme();
-    if (btnTheme) btnTheme.addEventListener('click', () => { setTheme(currentTheme === 'dark' ? 'light' : 'dark'); });
-
-    // ================= 2. 音乐通讯终端 =================
-    const playlist = [
-        { name: "01. 生命流「熠曲丰碑」-2025音律联觉ver.", src: hexoRoot + "music/生命流「熠曲丰碑」-2025音律联觉.mp3" },
-        { name: "02. 櫂", src: hexoRoot + "music/ヨルシカ - 櫂.mp3" },
-        { name: "03. ヰ世界の宝石譚", src: hexoRoot + "music/ヰ世界の宝石譚.mp3" },
-        { name: "04. KAWAIIめたもる交響曲", src: hexoRoot + "music/KAWAIIめたもる交響曲.mp3" }
-    ];
-    let currentTrackIndex = 0;
-    const audio = new Audio();
-    const btnMusic = document.getElementById('btnMusic');
-    const mpPlayPause = document.getElementById('mpPlayPause');
-    const mpPlaylistUI = document.getElementById('mpPlaylistUI');
-
-    if (btnMusic && musicPanel) {
-        btnMusic.addEventListener('click', () => { musicPanel.classList.toggle('active'); });
-
-        if (mpPlaylistUI) {
-            playlist.forEach((track, index) => {
-                const li = document.createElement('li');
-                li.textContent = track.name;
-                li.onclick = () => loadTrack(index, true);
-                mpPlaylistUI.appendChild(li);
-            });
-        }
-
-        const MPK = { idx: 'prts-mp-idx', time: 'prts-mp-time', playing: 'prts-mp-playing' };
-        const MPV = 'prts-mp-volume';
-        let persistMpTimer = 0;
-
-        const mpVolumeBar = document.getElementById('mpVolumeBar');
-        function applyVolume(v) {
-            let x = parseFloat(v);
-            if (Number.isNaN(x)) x = 0.85;
-            x = Math.max(0, Math.min(1, x));
-            audio.volume = x;
-            if (mpVolumeBar) mpVolumeBar.value = String(x);
-            try { localStorage.setItem(MPV, String(x)); } catch (e) { /* ignore */ }
-        }
-        try {
-            const sv = localStorage.getItem(MPV);
-            if (sv != null && sv !== '') applyVolume(sv);
-            else applyVolume(0.85);
-        } catch (e) {
-            applyVolume(0.85);
-        }
-        if (mpVolumeBar) {
-            mpVolumeBar.addEventListener('input', () => applyVolume(mpVolumeBar.value));
-        }
-
-        function persistMp() {
-            try {
-                sessionStorage.setItem(MPK.idx, String(currentTrackIndex));
-                sessionStorage.setItem(MPK.time, String(audio.currentTime || 0));
-                sessionStorage.setItem(MPK.playing, audio.paused ? '0' : '1');
-            } catch (e) { /* ignore */ }
-        }
-
-        function loadTrack(index, autoPlay = false) {
-            if (playlist.length === 0) return;
-            currentTrackIndex = index;
-            audio.src = playlist[index].src;
-            const mpTitle = document.getElementById('mpTitle');
-            if (mpTitle) mpTitle.textContent = playlist[index].name;
-
-            if (mpPlaylistUI) {
-                const items = mpPlaylistUI.querySelectorAll('li');
-                items.forEach(item => item.classList.remove('playing'));
-                if (items[index]) items[index].classList.add('playing');
-            }
-            if (autoPlay) togglePlay(true);
-            persistMp();
-        }
-
-        function togglePlay(forcePlay = false) {
-            if (audio.paused || forcePlay) {
-                audio.play().then(() => {
-                    if (mpPlayPause) mpPlayPause.textContent = "⏸";
-                    btnMusic.classList.add('btn-playing');
-                    persistMp();
-                }).catch(() => {
-                    if (mpPlayPause) mpPlayPause.textContent = "▶";
-                    btnMusic.classList.remove('btn-playing');
-                    persistMp();
-                });
-            } else {
-                audio.pause();
-                if (mpPlayPause) mpPlayPause.textContent = "▶";
-                btnMusic.classList.remove('btn-playing');
-                persistMp();
-            }
-        }
-
-        if (mpPlayPause) mpPlayPause.addEventListener('click', () => togglePlay());
-        const mpPrev = document.getElementById('mpPrev');
-        const mpNext = document.getElementById('mpNext');
-        if (mpPrev) mpPrev.addEventListener('click', () => { let newIndex = currentTrackIndex - 1; if (newIndex < 0) newIndex = playlist.length - 1; loadTrack(newIndex, true); });
-        if (mpNext) mpNext.addEventListener('click', () => { let newIndex = currentTrackIndex + 1; if (newIndex >= playlist.length) newIndex = 0; loadTrack(newIndex, true); });
-        audio.addEventListener('ended', () => { if (mpNext) mpNext.click(); });
-
-        const mpProgressBar = document.getElementById('mpProgressBar');
-        const mpTimeCurrent = document.getElementById('mpTimeCurrent');
-        const mpTimeTotal = document.getElementById('mpTimeTotal');
-
-        function formatTime(seconds) {
-            if (isNaN(seconds)) return "00:00";
-            const m = Math.floor(seconds / 60);
-            const s = Math.floor(seconds % 60);
-            return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
-        }
-
-        audio.addEventListener('loadedmetadata', () => {
-            if (mpTimeTotal) mpTimeTotal.textContent = formatTime(audio.duration);
-            if (mpProgressBar) mpProgressBar.max = audio.duration;
-        });
-
-        let isDragging = false;
-        audio.addEventListener('timeupdate', () => {
-            if (mpTimeCurrent) mpTimeCurrent.textContent = formatTime(audio.currentTime);
-            if (!isDragging && mpProgressBar) mpProgressBar.value = audio.currentTime;
-            const t = Date.now();
-            if (t - persistMpTimer > 900) {
-                persistMpTimer = t;
-                persistMp();
-            }
-        });
-
-        audio.addEventListener('pause', persistMp);
-        audio.addEventListener('play', persistMp);
-        window.addEventListener('pagehide', persistMp);
-
-        function resumeIfUserLeftPlaying() {
-            try {
-                if (sessionStorage.getItem(MPK.playing) !== '1') return;
-                if (!audio.src) return;
-                if (audio.paused) {
-                    audio.play().then(() => {
-                        if (mpPlayPause) mpPlayPause.textContent = '⏸';
-                        btnMusic.classList.add('btn-playing');
-                    }).catch(() => {});
-                }
-            } catch (e) { /* ignore */ }
-        }
-        window.addEventListener('pageshow', () => { resumeIfUserLeftPlaying(); });
-        document.addEventListener('visibilitychange', () => {
-            if (!document.hidden) resumeIfUserLeftPlaying();
-        });
-        document.addEventListener('pointerdown', resumeIfUserLeftPlaying, { capture: true, passive: true });
-
-        if (mpProgressBar) {
-            mpProgressBar.addEventListener('mousedown', () => { isDragging = true; });
-            mpProgressBar.addEventListener('mouseup', () => { isDragging = false; audio.currentTime = mpProgressBar.value; persistMp(); });
-            mpProgressBar.addEventListener('touchstart', () => { isDragging = true; });
-            mpProgressBar.addEventListener('touchend', () => { isDragging = false; audio.currentTime = mpProgressBar.value; persistMp(); });
-        }
-
-        let restored = false;
-        try {
-            const si = sessionStorage.getItem(MPK.idx);
-            const st = sessionStorage.getItem(MPK.time);
-            const sp = sessionStorage.getItem(MPK.playing);
-            if (si != null && si !== '') {
-                const idx = parseInt(si, 10);
-                if (idx >= 0 && idx < playlist.length) {
-                    loadTrack(idx, false);
-                    const seek = parseFloat(st);
-                    const applySeek = () => {
-                        if (!isNaN(seek) && seek > 0 && audio.duration && seek < audio.duration - 0.5) {
-                            audio.currentTime = seek;
-                        }
-                    };
-                    audio.addEventListener('loadedmetadata', applySeek, { once: true });
-                    applySeek();
-                    restored = true;
-                    if (sp === '1') {
-                        const tryResume = () => { togglePlay(true); };
-                        if (audio.readyState >= 2) tryResume();
-                        else audio.addEventListener('canplay', tryResume, { once: true });
-                    }
-                }
-            }
-        } catch (e) { /* ignore */ }
-        if (!restored) loadTrack(0, false);
-    }
-
-    // ================= 3. 全屏背景飘浮粒子 =================
-    const bgCanvas = document.getElementById('global-bg-particles');
-    if (bgCanvas && !fxOff && !prtsLowFx) {
-        const bctx = bgCanvas.getContext('2d');
-        const floats = [];
-        const N = prtsLowFx ? 52 : 96;
-
-        function resizeBg() {
-            bgCanvas.width = window.innerWidth;
-            bgCanvas.height = window.innerHeight;
-        }
-        resizeBg();
-        window.addEventListener('resize', resizeBg);
-
-        for (let i = 0; i < N; i++) {
-            floats.push({
-                x: Math.random() * window.innerWidth,
-                y: Math.random() * window.innerHeight,
-                r: Math.random() * 1.65 + 0.45,
-                vx: (Math.random() - 0.5) * 0.22,
-                vy: (Math.random() - 0.5) * 0.22,
-                ph: Math.random() * Math.PI * 2,
-                a: Math.random() * 0.42 + 0.2
-            });
-        }
-
-        let bgLast = 0;
-        const bgFrameMs = prtsLowFx ? 70 : 28;
-        function tickBg(now) {
-            requestAnimationFrame(tickBg);
-            if (document.hidden) return;
-            if (now - bgLast < bgFrameMs) return;
-            bgLast = now;
-            bctx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
-            const light = document.body.getAttribute('data-theme') === 'light';
-            const t = now / 1000;
-            floats.forEach((p, i) => {
-                p.x += p.vx + Math.sin(t * 0.65 + p.ph + i) * 0.1;
-                p.y += p.vy + Math.cos(t * 0.5 + p.ph) * 0.08;
-                if (p.x < -20) p.x = bgCanvas.width + 20;
-                if (p.x > bgCanvas.width + 20) p.x = -20;
-                if (p.y < -20) p.y = bgCanvas.height + 20;
-                if (p.y > bgCanvas.height + 20) p.y = -20;
-                const alphaBoost = light ? 1.15 : 1.25;
-                bctx.fillStyle = light ? 'rgba(0,100,200,' + Math.min(1, p.a * alphaBoost) + ')' : 'rgba(0,212,255,' + Math.min(1, p.a * alphaBoost) + ')';
-                bctx.beginPath();
-                bctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                bctx.fill();
-            });
-        }
-        requestAnimationFrame(tickBg);
-    }
-
-    // ================= 4. 右下角 Logo 粒子（与 FAB 同栈） =================
-    const canvas = document.getElementById('particle-canvas');
-    const logoHolder = document.getElementById('logoCorner');
-    if (canvas && logoHolder && !fxOff) {
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        const mouse = { x: null, y: null };
-        const repelRadius = 22;
-        let trailX = null;
-        let trailY = null;
-        let prevTrailX = null;
-        let prevTrailY = null;
-
-        function initCanvas() {
-            canvas.width = logoHolder.clientWidth;
-            canvas.height = logoHolder.clientHeight;
-            trailX = trailY = prevTrailX = prevTrailY = null;
-        }
-        initCanvas();
-        window.addEventListener('resize', initCanvas);
-
-        function distParticleToSegment(px, py, ax, ay, bx, by) {
-            const abx = bx - ax;
-            const aby = by - ay;
-            const abLen2 = abx * abx + aby * aby;
-            if (abLen2 < 1e-8) {
-                const dx = px - ax;
-                const dy = py - ay;
-                const d = Math.sqrt(dx * dx + dy * dy);
-                return { d, nx: d > 1e-6 ? dx / d : 0, ny: d > 1e-6 ? dy / d : 0 };
-            }
-            let t = ((px - ax) * abx + (py - ay) * aby) / abLen2;
-            t = Math.max(0, Math.min(1, t));
-            const qx = ax + t * abx;
-            const qy = ay + t * aby;
-            const dx = px - qx;
-            const dy = py - qy;
-            const d = Math.sqrt(dx * dx + dy * dy);
-            return { d, nx: d > 1e-6 ? dx / d : 0, ny: d > 1e-6 ? dy / d : 0 };
-        }
-
-        (function trailSmoothLoop() {
-            requestAnimationFrame(trailSmoothLoop);
-            if (document.hidden || fxOff) return;
-            const rect = canvas.getBoundingClientRect();
-            if (mouse.x != null && mouse.y != null) {
-                const tx = mouse.x - rect.left;
-                const ty = mouse.y - rect.top;
-                if (trailX == null || trailY == null) {
-                    trailX = tx;
-                    trailY = ty;
-                } else {
-                    trailX += (tx - trailX) * 0.18;
-                    trailY += (ty - trailY) * 0.18;
-                }
-            }
-        })();
-
-        function sampleLogoPoints(imageData, size, threshold, step) {
-            const out = [];
-            for (let y = 0; y < size; y += step) {
-                for (let x = 0; x < size; x += step) {
-                    const i = ((y * size + x) * 4);
-                    const a = imageData[i + 3];
-                    if (a > threshold) {
-                        const r = imageData[i];
-                        const g = imageData[i + 1];
-                        const b = imageData[i + 2];
-                        out.push({ x, y, r, g, b });
-                    }
-                }
-            }
-            return out;
-        }
-
-        function downsamplePoints(points, maxN) {
-            if (points.length <= maxN) return points;
-            const step = Math.ceil(points.length / maxN);
-            const res = [];
-            for (let i = 0; i < points.length; i += step) res.push(points[i]);
-            return res;
-        }
-
-        const logoImg = new Image();
-        logoImg.src = hexoRoot + 'logo.png';
-        logoImg.onload = function () {
-            const tempCanvas = document.createElement('canvas');
-            const tempCtx = tempCanvas.getContext('2d');
-            const size = 200;
-            tempCanvas.width = size;
-            tempCanvas.height = size;
-            tempCtx.drawImage(logoImg, 0, 0, size, size);
-            const imageData = tempCtx.getImageData(0, 0, size, size).data;
-
-            const scale = Math.min(1.45, (canvas.width / size) * 0.92);
-            const blockW = size * scale;
-            const blockH = size * scale;
-            const offsetX = (canvas.width - blockW) / 2;
-            const offsetY = Math.max(8, canvas.height - blockH - 6);
-
-            const maxPts = prtsLowFx ? 1100 : 2400;
-            let pts = sampleLogoPoints(imageData, size, 200, prtsLowFx ? 3 : 2);
-            if (pts.length < 120) pts = sampleLogoPoints(imageData, size, 160, prtsLowFx ? 3 : 2);
-            pts = downsamplePoints(pts, maxPts);
-
-            class Particle {
-                constructor(px, py, cr, cg, cb) {
-                    this.x = Math.random() * canvas.width;
-                    this.y = Math.random() * canvas.height;
-                    this.baseX = px;
-                    this.baseY = py;
-                    this.cr = cr;
-                    this.cg = cg;
-                    this.cb = cb;
-                    this.density = (Math.random() * 6) + 14;
-                }
-                draw() {
-                    const k = 1.22;
-                    const rr = Math.min(255, Math.round(this.cr * k + 12));
-                    const gg = Math.min(255, Math.round(this.cg * k + 18));
-                    const bb = Math.min(255, Math.round(this.cb * k + 22));
-                    ctx.fillStyle = 'rgb(' + rr + ',' + gg + ',' + bb + ')';
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, prtsLowFx ? 1.12 : 1.32, 0, Math.PI * 2);
-                    ctx.fill();
-                }
-                updateSeg(ax, ay, bx, by, R) {
-                    const { d, nx, ny } = distParticleToSegment(this.x, this.y, ax, ay, bx, by);
-                    if (d < R && d > 1e-4) {
-                        const force = (R - d) / R;
-                        const f = force * this.density * 0.38;
-                        this.x += nx * f;
-                        this.y += ny * f;
-                    } else {
-                        this.x += (this.baseX - this.x) * 0.11;
-                        this.y += (this.baseY - this.y) * 0.11;
-                    }
-                }
-            }
-
-            particles = pts.map(p => new Particle(
-                p.x * scale + offsetX,
-                p.y * scale + offsetY,
-                p.r, p.g, p.b
-            ));
-
-            let logoLast = 0;
-            const logoFrameMs = prtsLowFx ? 48 : 22;
-            function animateLogo(now) {
-                requestAnimationFrame(animateLogo);
-                if (document.hidden) return;
-                if (now - logoLast < logoFrameMs) return;
-                logoLast = now;
-                const bx = trailX;
-                const by = trailY;
-                ctx.clearRect(0, 0, canvas.width, canvas.height);
-                if (bx == null || by == null) {
-                    particles.forEach(p => {
-                        p.x += (p.baseX - p.x) * 0.11;
-                        p.y += (p.baseY - p.y) * 0.11;
-                        p.draw();
-                    });
-                    return;
-                }
-                const ax = prevTrailX != null ? prevTrailX : bx;
-                const ay = prevTrailY != null ? prevTrailY : by;
-                prevTrailX = bx;
-                prevTrailY = by;
-                particles.forEach(p => {
-                    p.updateSeg(ax, ay, bx, by, repelRadius);
-                    p.draw();
-                });
-            }
-            requestAnimationFrame(animateLogo);
-            console.log('PRTS: Logo particles (color):', particles.length);
-        };
-        logoImg.onerror = function () {
-            console.warn('PRTS: logo.png 加载失败，跳过侧栏形状粒子');
-        };
-
-        window.addEventListener('mousemove', e => { mouse.x = e.clientX; mouse.y = e.clientY; });
-        window.addEventListener('mouseout', () => { mouse.x = null; mouse.y = null; });
-    }
-
-    // ================= 5. 代码块：复制 + 横向滚动（兼容 figure.highlight） =================
-    function enhanceCodeBlocks(root) {
-        const scope = root || document;
-        scope.querySelectorAll('.post-content figure.highlight').forEach(fig => {
-            if (fig.closest('.code-block-wrap')) return;
-            const wrap = document.createElement('div');
-            wrap.className = 'code-block-wrap';
-            const bar = document.createElement('div');
-            bar.className = 'code-toolbar';
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'code-copy-btn';
-            btn.textContent = '复制';
-            btn.addEventListener('click', () => {
-                const t = (fig.innerText || '').replace(/\n+$/, '');
-                navigator.clipboard.writeText(t).then(() => {
-                    btn.textContent = '已复制';
-                    setTimeout(() => { btn.textContent = '复制'; }, 1400);
-                }).catch(() => { btn.textContent = '失败'; });
-            });
-            bar.appendChild(btn);
-            fig.parentNode.insertBefore(wrap, fig);
-            wrap.appendChild(bar);
-            wrap.appendChild(fig);
-        });
-        scope.querySelectorAll('.post-content > pre').forEach(pre => {
-            if (pre.closest('.code-block-wrap') || pre.closest('figure.highlight')) return;
-            const wrap = document.createElement('div');
-            wrap.className = 'code-block-wrap';
-            const bar = document.createElement('div');
-            bar.className = 'code-toolbar';
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'code-copy-btn';
-            btn.textContent = '复制';
-            btn.addEventListener('click', () => {
-                const t = (pre.innerText || '').replace(/\n+$/, '');
-                navigator.clipboard.writeText(t).then(() => {
-                    btn.textContent = '已复制';
-                    setTimeout(() => { btn.textContent = '复制'; }, 1400);
-                }).catch(() => { btn.textContent = '失败'; });
-            });
-            bar.appendChild(btn);
-            pre.parentNode.insertBefore(wrap, pre);
-            wrap.appendChild(bar);
-            wrap.appendChild(pre);
-        });
-    }
-    enhanceCodeBlocks(document);
-
-    // ================= 6. 首页封面图：极端尺寸则隐藏横幅 =================
-    document.querySelectorAll('img[data-cover-watch]').forEach(img => {
-        function check() {
-            const w = img.naturalWidth;
-            const h = img.naturalHeight;
-            if (!w || !h) return;
-            const ar = h / w;
-            if (w > 4400 || h > 3200 || ar > 2.25 || ar < 0.12) {
-                const wrap = img.closest('.ak-card-banner-wrap');
-                if (wrap) wrap.style.display = 'none';
-            }
-        }
-        if (img.complete) check();
-        else img.addEventListener('load', check, { once: true });
-        img.addEventListener('error', () => {
-            const wrap = img.closest('.ak-card-banner-wrap');
-            if (wrap) wrap.style.display = 'none';
-        }, { once: true });
-    });
-});
-</script>
- 
+<dialog id="search" aria-label="搜索文章">
+  <form role="search" class="query">
+    <svg class="icon i-search" aria-hidden="true"><use href="/art/icons.svg#search"/></svg><input id="keyword" type="search" placeholder="搜索标题或正文" aria-label="关键词" autocomplete="off" autofocus>
+    <button type="button" class="close" aria-label="关闭搜索">关闭</button>
+  </form>
+  <p class="status" role="status"></p>
+  <div id="results"></div>
+</dialog>
+<dialog id="player" aria-label="音乐播放器">
+  <div class="player-heading"><svg class="icon i-music" aria-hidden="true"><use href="/art/icons.svg#music"/></svg><span>播放列表</span><button class="close" aria-label="关闭播放器"><svg class="icon i-x" aria-hidden="true"><use href="/art/icons.svg#x"/></svg></button></div>
+  <ol id="tracks"></ol>
+  <div class="seek"><time>00:00</time><input aria-label="进度" type="range" min="0" max="100" value="0" step="0.25"><time>00:00</time></div>
+  <div class="player-controls">
+    <button id="prev" aria-label="上一首"><svg class="icon i-prev" aria-hidden="true"><use href="/art/icons.svg#prev"/></svg></button>
+    <button id="play" aria-label="播放"><svg class="icon i-play" aria-hidden="true"><use href="/art/icons.svg#play"/></svg><svg class="icon i-pause" aria-hidden="true"><use href="/art/icons.svg#pause"/></svg></button>
+    <button id="next" aria-label="下一首"><svg class="icon i-next" aria-hidden="true"><use href="/art/icons.svg#next"/></svg></button>
+    <label><svg class="icon i-volume" aria-hidden="true"><use href="/art/icons.svg#volume"/></svg><input type="range" id="volume" aria-label="音量" min="0" max="1" step="0.02" value="0.85"></label>
+  </div>
+  <span role="status"></span>
+</dialog>
 </body>
 </html>

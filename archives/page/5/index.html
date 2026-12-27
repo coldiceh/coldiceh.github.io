@@ -1,7 +1,26 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="zh-CN" class="compact" data-theme="light">
 <head>
-    <meta name="referrer" content="no-referrer" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>归档 · 第 5 页 | QAQ</title>
+<link rel="icon" href="/avatar.jpg" type="image/jpeg">
+<script>
+(() => {
+  const html = document.documentElement;
+  const hour = new Date().getHours();
+  html.dataset.theme = hour >= 6 && hour < 18 ? 'light' : 'dark';
+  try {
+    const theme = localStorage.getItem('qaq-theme');
+    if (theme === 'light' || theme === 'dark') html.dataset.theme = theme;
+    if (localStorage.getItem('prts-fx') === '0') html.classList.add('still');
+    if (localStorage.getItem('qaq-archive') === 'compact') html.classList.add('compact');
+    if (localStorage.getItem('qaq-archive') === 'full') html.classList.remove('compact');
+  } catch {}
+})();
+</script>
+<link rel="stylesheet" href="/css/style.css">
 <script>
 window.MathJax = {
   tex: {
@@ -12,1128 +31,129 @@ window.MathJax = {
 };
 </script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-<meta charset="UTF-8">
-<title>QAQ</title>
-<link rel="icon" href="/avatar.jpg" type="image/jpeg">
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.9.0/styles/atom-one-dark.min.css" crossorigin="anonymous">
-<link rel="stylesheet" href="/css/style.css">
-<script>try{if(localStorage.getItem('prts-fx')==='0')document.documentElement.classList.add('prts-fx-off');}catch(e){}</script>
-
-<meta name="generator" content="Hexo 8.1.1"></head>
-<body data-hexo-root="/">
-
-<canvas id="global-bg-particles" aria-hidden="true"></canvas>
-
-
-<header class="terminal-nav">
-    <a href="/" class="nav-logo">QAQ</a>
-    <nav class="nav-menu">
-        <a href="/" class="nav-item"><span class="nav-en">INDEX</span><span class="nav-cn">首页</span></a>
-        <a href="/archives/" class="nav-item active"><span class="nav-en">ARCHIVES</span><span class="nav-cn">归档</span></a>
-        <a href="/tags/" class="nav-item"><span class="nav-en">TAGS</span><span class="nav-cn">标签</span></a>
-        <a href="/essay-archive/" class="nav-item"><span class="nav-en">TIMELINE</span><span class="nav-cn">月档</span></a>
-        <a href="/about/" class="nav-item"><span class="nav-en">PROFILE</span><span class="nav-cn">自述</span></a>
-    </nav>
+<script defer src="/lib/blog.js"></script>
+</head>
+<body id="top" data-view="archive">
+<a href="#main" class="skip">跳到正文</a>
+<div class="landscape" aria-hidden="true"></div>
+<header class="sky">
+  <div class="identity">
+    <a href="/about/" aria-label="snowsant 的自述" class="portrait"><img src="/avatar.jpg" width="36" height="36" alt=""></a>
+    <a href="/" class="brand">QAQ</a><a href="/about/" class="signature">snowsant</a>
+  </div>
+  <nav class="menu" aria-label="主导航"><a href="/">首页</a><a href="/archives/" aria-current="page">归档</a><a href="/tags/">标签</a><a href="/essay-archive/">月档</a><a href="/about/">自述</a></nav>
+  <div class="tools">
+    <button id="open-search" aria-label="搜索文章" title="搜索文章 ( / )" aria-haspopup="dialog" aria-controls="search" aria-keyshortcuts="/"><svg class="icon i-search" aria-hidden="true"><use href="/art/icons.svg#search"/></svg><span>搜索</span></button>
+    <span class="divider"></span>
+    <button id="open-player" aria-label="音乐播放器" title="音乐播放器" aria-haspopup="dialog" aria-controls="player"><svg class="icon i-music" aria-hidden="true"><use href="/art/icons.svg#music"/></svg></button>
+    <button id="effects" aria-label="星光动效" title="星光动效" aria-pressed="true"><svg class="icon i-stars" aria-hidden="true"><use href="/art/icons.svg#stars"/></svg></button>
+    <button id="theme" aria-label="切换昼夜" title="切换昼夜"><svg class="icon i-moon" aria-hidden="true"><use href="/art/icons.svg#moon"/></svg><svg class="icon i-sun" aria-hidden="true"><use href="/art/icons.svg#sun"/></svg></button>
+  </div>
 </header>
-
-<aside class="sidebar">
-    <div class="sidebar-content" style="position: relative; z-index: 2; width: 100%; height: 100%;">
-        <div class="sidebar-scroll">
-    <div class="avatar-box"><img src="/avatar.jpg" alt="Avatar"></div>
-    <h2 class="sidebar-title">snowsant</h2>
-
-    
-    
-    <div class="sidebar-social-row">
-        
-        <a class="sidebar-bili-link" href="https://space.bilibili.com/398617002" target="_blank" rel="noopener noreferrer" title="哔哩哔哩空间" aria-label="哔哩哔哩空间">
-            <svg class="sidebar-bili-svg" viewBox="0 0 24 24" width="32" height="32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <rect width="24" height="24" rx="5" fill="#FB7299"/>
-                <path fill="#fff" d="M8.5 9.2h7v5.6h-7V9.2zm1.3 1.3v3h4.4v-3H9.8z" opacity=".95"/>
-                <path fill="#fff" d="M9.2 7.3l.9 1.2h3.8l.9-1.2H12l-.4.6h-.8l-.4-.6H9.2z"/>
-            </svg>
-        </a>
-        
-        
-        <a class="sidebar-mail-link" href="mailto:h1195362230@gmail.com" title="发邮件" aria-label="发邮件到 h1195362230@gmail.com">
-            <svg class="sidebar-mail-svg" viewBox="0 0 24 24" width="32" height="32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <rect width="24" height="24" rx="5" fill="rgba(0,212,255,0.25)"/>
-                <path fill="none" stroke="currentColor" stroke-width="1.4" d="M4.5 7.5h15v10h-15z"/>
-                <path fill="none" stroke="currentColor" stroke-width="1.4" d="M4.5 7.5L12 13l7.5-5.5"/>
-            </svg>
-        </a>
-        
-    </div>
-    
-
-    
-<section class="sidebar-block game-ids-block">
-    <div class="game-ids-list">
-        
-        
-        <div class="game-id-card">
-            <div class="game-id-icon" aria-hidden="true">
-                
-                <img src="/icons/arknights-icon.png" alt="" />
-                
-            </div>
-            <div class="game-id-body">
-                <div class="game-id-title">明日方舟</div>
-                <div class="game-id-nick">抢不到音律退坑了#8809</div>
-                <div class="game-id-meta">
-                    
-                    <span class="game-id-uid">UID 223458022</span>
-                    <button type="button" class="game-id-copy" data-copy="223458022" title="复制 UID">⧉</button>
-                    
-                    <span class="game-id-server">官服</span>
-                </div>
-            </div>
-        </div>
-        
-        <div class="game-id-card">
-            <div class="game-id-icon" aria-hidden="true">
-                
-                <img src="/icons/endfield-icon.png" alt="" />
-                
-            </div>
-            <div class="game-id-body">
-                <div class="game-id-title">终末地</div>
-                <div class="game-id-nick">magina1</div>
-                <div class="game-id-meta">
-                    
-                    <span class="game-id-uid">UID 1859761269</span>
-                    <button type="button" class="game-id-copy" data-copy="1859761269" title="复制 UID">⧉</button>
-                    
-                    <span class="game-id-server">官服</span>
-                </div>
-            </div>
-        </div>
-        
-    </div>
-</section>
-
-
-
-    <section class="sidebar-block">
-        <h3 class="sidebar-section-title">搜索</h3>
-        <form class="sidebar-search-form" id="sidebar-search-form" action="javascript:;" role="search">
-            <div class="search-row">
-                <input type="search" id="local-search-input" class="search-input" placeholder="标题 / 正文关键词…" autocomplete="off" aria-label="搜索文章">
-                <button type="submit" class="search-submit" id="local-search-btn">找找看</button>
-            </div>
-        </form>
-        <div class="search-results" id="local-search-results" hidden></div>
-    </section>
-
-    <section class="sidebar-block">
-        <h3 class="sidebar-section-title">常用链接</h3>
-        <nav class="sidebar-links" aria-label="常用链接">
-            <a href="/archives/">归档</a>
-            <a href="/tags/">全部标签</a>
-            <a href="/essay-archive/">随笔档案</a>
-        </nav>
-    </section>
+<main id="main" class="paper" tabindex="-1">
+  <div class="mist" aria-hidden="true"><div></div></div>
+<header class="chapter"><svg class="icon i-compass" aria-hidden="true"><use href="/art/icons.svg#compass"/></svg><h1>归档</h1><span class="thread" aria-hidden="true"></span><span class="total">72 篇</span><div class="modes" role="group" aria-label="显示方式"><button data-mode="full" title="显示摘要" aria-label="显示摘要"><svg class="icon i-summary" aria-hidden="true"><use href="/art/icons.svg#summary"/></svg></button><button data-mode="compact" title="精简列表" aria-label="精简列表"><svg class="icon i-list" aria-hidden="true"><use href="/art/icons.svg#list"/></svg></button></div></header>
+<div class="entries">
+<article class="entry">
+  <time datetime="2021-06-24"><span>06.24</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/24/构造/">构造</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/动态规划/">动态规划</a><a href="/tags/图论/">图论</a><a href="/tags/组合数学/">组合数学</a></span></div>
+    <p class="excerpt">一是否存在三个长度为$n$的$0\sim n-1$的排列$a,b,c$，使得$a_i+b_i=c_i \pmod n$。如果是则请给出构造。 显然$n$为偶数时，左边的和为$(n-1)n$，而右边的和为$\frac{(n-1)n}{2}$，在$\bmod n$意义下左边是$0$，右边是…</p>
+  </div>
+</article>
+<article class="entry">
+  <time datetime="2021-06-22"><span>06.22</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/22/杂题选做2/">杂题选做2</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/动态规划/">动态规划</a><a href="/tags/图论/">图论</a><a href="/tags/字符串/">字符串</a><a href="/tags/数据结构/">数据结构</a><a href="/tags/数论/">数论</a><a href="/tags/概率期望/">概率期望</a><a href="/tags/组合数学/">组合数学</a></span></div>
+    <p class="excerpt">CF533D Landmarkssolution只考虑最后剩下来的柱子，假设柱子$i$两边分别为柱子$j$和柱子$k$，需要满足$d_i\ge \frac{x_k+x_j}{2}$。考虑在不加仍何柱子的情况下，如何判断会不会塌。 设$dp_i$表示考虑前$i$个柱子，在第$i$个柱子选做最后保留的柱子的情况下，前一个选…</p>
+  </div>
+</article>
+<article class="entry">
+  <time datetime="2021-06-20"><span>06.20</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/20/一道生成函数题目/">一道生成函数题目</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/数论/">数论</a><a href="/tags/组合数学/">组合数学</a></span></div>
+    <p class="excerpt">对于集合$S$，定义$w(S)=\prod\limits_{x\in S} x$。 定义$F(n,k)=\sum\limits_{S\subseteq [n],|S|=k} w(S), (0\leq k\leq n)$ 给定质数$p$，对于$\forall i \in [0,p)$，求存在…</p>
+  </div>
+</article>
+<article class="entry">
+  <time datetime="2021-06-20"><span>06.20</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/20/正睿题目选做/">正睿题目选做</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/动态规划/">动态规划</a><a href="/tags/图论/">图论</a><a href="/tags/字符串/">字符串</a><a href="/tags/数论/">数论</a><a href="/tags/概率期望/">概率期望</a><a href="/tags/组合数学/">组合数学</a></span></div>
+    <p class="excerpt">21zr省选第一轮摸底赛day1A. 快题目描述​ 蔡老板有$n$个豪宅，第$i$个坐标为$(a_i,b_i)$，每个豪宅有一个加油站，单价为$c_i$，加油站里面有无限的油。 ​ 第$i$个豪宅到到第$j$个豪宅的距离$d(i,j)$为$|a_i-a_j|+|b_i-b_j|$。蔡老板想开豪车从第$1$个豪宅到第…</p>
+  </div>
+</article>
+<article class="entry">
+  <time datetime="2021-06-19"><span>06.19</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/19/CF538E/">CF538E</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/动态规划/">动态规划</a><a href="/tags/组合数学/">组合数学</a><a href="/tags/题解/">题解</a></span></div>
+    <p class="excerpt">假设$A$为先手，即想要得到较大权值的人，$B$为后手。 令$w(u)$表示$u$子树中叶子的个数。假设某个非叶顶点$u$有子节点$v_1,v_2,\cdots ,v_k$，并且在要在叶子上排列的数字为$1,2,\cdots ,w(u)$。当前并不能确定如何排列这些数字，但是假设现在已经知道关于子树中所需要的信息。 先…</p>
+  </div>
+</article>
+<article class="entry">
+  <time datetime="2021-06-19"><span>06.19</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/19/cf812e/">cf812e</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/博弈/">博弈</a><a href="/tags/题解/">题解</a></span></div>
+    <p class="excerpt">题意：给定一棵$n$个节点的苹果树，第$i$个点上有$a_i$个苹果。这棵树有一个特殊的性质是：从根到任何叶子的路径长度的奇偶性相同。 Sagheer 和 Soliman 将在树上轮流移动，Soliman 先手，当轮到某个玩家在自己的回合不能移动时这个玩家失败。 每次移动时，两个玩家都可以任意选择一个节点，从中取出至少…</p>
+  </div>
+</article>
+<article class="entry">
+  <time datetime="2021-06-15"><span>06.15</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/15/图论与网络流题目部分/">图论与网络流题目部分</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/动态规划/">动态规划</a><a href="/tags/图论/">图论</a><a href="/tags/数据结构/">数据结构</a></span></div>
+    <p class="excerpt">CTT2020 D2T3给定一个$n$个点的竞赛图（竞赛图是通过在无向完整图中为每个边缘分配方向而获得的有向图），对于每一条边，要求出这条边反向后的图在强连通缩点后的图的个数。 $n\leq 5000$ sol： 考虑先求出原图中的强连通分量，如果一条边的两端不在同一个强连通分量中，那么答案很好求。 就大概对竞赛图所有…</p>
+  </div>
+</article>
+<article class="entry">
+  <time datetime="2021-06-15"><span>06.15</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/15/两道分块/">两道分块</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/字符串/">字符串</a><a href="/tags/数据结构/">数据结构</a><a href="/tags/计算几何/">计算几何</a></span></div>
+    <p class="excerpt">题面: 维护一个长度为$n$的正整数序列$a$，给定常数$m$. 需要进行$q$次操作。一次操作为以下三个操作的一种: 1 l r:区间模$m$.即$\forall l\leq i\leq r$,将$a_i$替换为…</p>
+  </div>
+</article>
+<article class="entry">
+  <time datetime="2021-06-15"><span>06.15</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/15/SAM/">SAM</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/图论/">图论</a><a href="/tags/字符串/">字符串</a></span></div>
+    <p class="excerpt">其结构包含两部分：有向单词无环图（$\texttt{DAWG}$）以及一棵树（$\texttt{parent}$树）。 它们的节点集合相同。 目标：最小化节点集合大小！ DAWG$\texttt{DAWG}$是$\texttt{DAG}$，其中每个节点表示一个或多个$\texttt{S}$的子串。特别地，起始节点对应…</p>
+  </div>
+</article>
+<article class="entry">
+  <time datetime="2021-06-15"><span>06.15</span><small>2021</small></time>
+  <div class="entry-body">
+    <div class="entry-line"><h2><a href="/2021/06/15/[CTSC2018]暴力写挂/">[CTSC2018]暴力写挂</a></h2><span class="topics"><svg class="icon i-tag" aria-hidden="true"><use href="/art/icons.svg#tag"/></svg><a href="/tags/动态规划/">动态规划</a><a href="/tags/数据结构/">数据结构</a></span></div>
+    <p class="excerpt">考虑枚举$T’$中两点的$lca$,之后要做的为最大化$dep_x+dep_y-dep_{lca(x,y)}$,转化一下式子就是$\frac {dep_x+dep_y+dist_{x,y} }{2}$.那么我们考虑在边分树的每一个节点维护往左最大的$dep_x+dist_{a,x}$和往右最大的…</p>
+  </div>
+</article>
 </div>
-
+<nav class="pagination" aria-label="分页"> <a class="page-link" href="/archives/page/4/">← 上一页</a> <div class="pagination-nums"> <a class="page-num" href="/archives/">1</a> <a class="page-num" href="/archives/page/2/">2</a> <a class="page-num" href="/archives/page/3/">3</a> <a class="page-num" href="/archives/page/4/">4</a> <a class="page-num current" aria-current="page" href="/archives/page/5/">5</a> <a class="page-num" href="/archives/page/6/">6</a> <a class="page-num" href="/archives/page/7/">7</a> <a class="page-num" href="/archives/page/8/">8</a> </div> <a class="page-link page-link-next" href="/archives/page/6/">下一页 →</a> </nav>
+  <footer class="colophon">
+    <span>© snowsant</span>
+    <div class="contacts">
+      <a href="https://space.bilibili.com/398617002" target="_blank" rel="noopener noreferrer">哔哩哔哩</a><a href="mailto:h1195362230@gmail.com">邮箱</a>
+      <a href="/comments/">留言</a>
     </div>
-</aside>
-
-<main class="main-content">
-    <h2 class="archive-title">
-    
-    // ARCHIVES
-    
-</h2>
-<div class="post-list">
-    
-        
-<article class="ak-card ak-card--banner">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-24</span>
-        </div>
-        <h3 class="ak-card-title ak-card-title--banner">
-            <a href="/2021/06/24/%E6%9E%84%E9%80%A0/">构造</a>
-        </h3>
-        
-        <a href="/2021/06/24/%E6%9E%84%E9%80%A0/" class="ak-card-banner-wrap" aria-hidden="true" tabindex="-1">
-            <img class="ak-card-banner-img" src="https://files.catbox.moe/s5iovy.png" alt="" loading="lazy" decoding="async" data-cover-watch="1" />
-        </a>
-        
-        <div class="ak-card-excerpt">
-            
-            一是否存在三个长度为$n$的$0\sim n-1$的排列$a,b,c$，使得$a_i+b_i&#x3D;c_i \pmod n$。如果是则请给出构造。
-显然$n$为偶数时，左边的和为$(n-1)n$，而右边的和为$\frac{(n-1)n}{2}$，在$\bmod n$意义下左边是$0$，右边是$\frac{n}{2}...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/24/%E6%9E%84%E9%80%A0/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-        
-<article class="ak-card">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-22</span>
-        </div>
-        <h3 class="ak-card-title">
-            <a href="/2021/06/22/%E6%9D%82%E9%A2%98%E9%80%89%E5%81%9A2/">杂题选做2</a>
-        </h3>
-        
-        <div class="ak-card-excerpt">
-            
-            CF533D Landmarkssolution只考虑最后剩下来的柱子，假设柱子$i$两边分别为柱子$j$和柱子$k$，需要满足$d_i\ge \frac{x_k+x_j}{2}$。考虑在不加仍何柱子的情况下，如何判断会不会塌。
-设$dp_i$表示考虑前$i$个柱子，在第$i$个柱子选做最后保留的柱子的情况下，前一个选...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/22/%E6%9D%82%E9%A2%98%E9%80%89%E5%81%9A2/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-        
-<article class="ak-card ak-card--banner">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-20</span>
-        </div>
-        <h3 class="ak-card-title ak-card-title--banner">
-            <a href="/2021/06/20/%E4%B8%80%E9%81%93%E7%94%9F%E6%88%90%E5%87%BD%E6%95%B0%E9%A2%98%E7%9B%AE/">一道生成函数题目</a>
-        </h3>
-        
-        <a href="/2021/06/20/%E4%B8%80%E9%81%93%E7%94%9F%E6%88%90%E5%87%BD%E6%95%B0%E9%A2%98%E7%9B%AE/" class="ak-card-banner-wrap" aria-hidden="true" tabindex="-1">
-            <img class="ak-card-banner-img" src="https://i.loli.net/2021/05/16/qFhBu2Zz8K1g7Wv.png" alt="" loading="lazy" decoding="async" data-cover-watch="1" />
-        </a>
-        
-        <div class="ak-card-excerpt">
-            
-            对于集合$S$，定义$w(S)&#x3D;\prod\limits_{x\in S} x$。
-定义$F(n,k)&#x3D;\sum\limits_{S\subseteq [n],|S|&#x3D;k} w(S), (0\leq k\leq n)$
-给定质数$p$，对于$\forall i \in [0,p)$，求存在...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/20/%E4%B8%80%E9%81%93%E7%94%9F%E6%88%90%E5%87%BD%E6%95%B0%E9%A2%98%E7%9B%AE/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-        
-<article class="ak-card ak-card--banner">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-20</span>
-        </div>
-        <h3 class="ak-card-title ak-card-title--banner">
-            <a href="/2021/06/20/%E6%AD%A3%E7%9D%BF%E9%A2%98%E7%9B%AE%E9%80%89%E5%81%9A/">正睿题目选做</a>
-        </h3>
-        
-        <a href="/2021/06/20/%E6%AD%A3%E7%9D%BF%E9%A2%98%E7%9B%AE%E9%80%89%E5%81%9A/" class="ak-card-banner-wrap" aria-hidden="true" tabindex="-1">
-            <img class="ak-card-banner-img" src="https://i.loli.net/2021/05/19/xFveCpVnGhL5YfQ.png" alt="" loading="lazy" decoding="async" data-cover-watch="1" />
-        </a>
-        
-        <div class="ak-card-excerpt">
-            
-            21zr省选第一轮摸底赛day1A. 快题目描述​		蔡老板有$n$个豪宅，第$i$个坐标为$(a_i,b_i)$，每个豪宅有一个加油站，单价为$c_i$，加油站里面有无限的油。
-​		第$i$个豪宅到到第$j$个豪宅的距离$d(i,j)$为$|a_i-a_j|+|b_i-b_j|$。蔡老板想开豪车从第$1$个豪宅到第...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/20/%E6%AD%A3%E7%9D%BF%E9%A2%98%E7%9B%AE%E9%80%89%E5%81%9A/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-        
-<article class="ak-card">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-19</span>
-        </div>
-        <h3 class="ak-card-title">
-            <a href="/2021/06/19/CF538E/">CF538E</a>
-        </h3>
-        
-        <div class="ak-card-excerpt">
-            
-            假设$A$为先手，即想要得到较大权值的人，$B$为后手。
-令$w(u)$表示$u$子树中叶子的个数。假设某个非叶顶点$u$有子节点$v_1,v_2,\cdots	,v_k$，并且在要在叶子上排列的数字为$1,2,\cdots ,w(u)$。当前并不能确定如何排列这些数字，但是假设现在已经知道关于子树中所需要的信息。
-先...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/19/CF538E/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-        
-<article class="ak-card">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-19</span>
-        </div>
-        <h3 class="ak-card-title">
-            <a href="/2021/06/19/cf812e/">cf812e</a>
-        </h3>
-        
-        <div class="ak-card-excerpt">
-            
-            题意：给定一棵$n$个节点的苹果树，第$i$个点上有$a_i$个苹果。这棵树有一个特殊的性质是：从根到任何叶子的路径长度的奇偶性相同。
-Sagheer 和 Soliman 将在树上轮流移动，Soliman 先手，当轮到某个玩家在自己的回合不能移动时这个玩家失败。
-每次移动时，两个玩家都可以任意选择一个节点，从中取出至少...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/19/cf812e/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-        
-<article class="ak-card ak-card--banner">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-15</span>
-        </div>
-        <h3 class="ak-card-title ak-card-title--banner">
-            <a href="/2021/06/15/%E5%9B%BE%E8%AE%BA%E4%B8%8E%E7%BD%91%E7%BB%9C%E6%B5%81%E9%A2%98%E7%9B%AE%E9%83%A8%E5%88%86/">图论与网络流题目部分</a>
-        </h3>
-        
-        <a href="/2021/06/15/%E5%9B%BE%E8%AE%BA%E4%B8%8E%E7%BD%91%E7%BB%9C%E6%B5%81%E9%A2%98%E7%9B%AE%E9%83%A8%E5%88%86/" class="ak-card-banner-wrap" aria-hidden="true" tabindex="-1">
-            <img class="ak-card-banner-img" src="https://i.loli.net/2021/04/27/UsQ3JXE1KON8wgA.png" alt="" loading="lazy" decoding="async" data-cover-watch="1" />
-        </a>
-        
-        <div class="ak-card-excerpt">
-            
-            CTT2020 D2T3给定一个$n$个点的竞赛图（竞赛图是通过在无向完整图中为每个边缘分配方向而获得的有向图），对于每一条边，要求出这条边反向后的图在强连通缩点后的图的个数。
-$n\leq 5000$
-sol：
-考虑先求出原图中的强连通分量，如果一条边的两端不在同一个强连通分量中，那么答案很好求。
-就大概对竞赛图所有...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/15/%E5%9B%BE%E8%AE%BA%E4%B8%8E%E7%BD%91%E7%BB%9C%E6%B5%81%E9%A2%98%E7%9B%AE%E9%83%A8%E5%88%86/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-        
-<article class="ak-card">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-15</span>
-        </div>
-        <h3 class="ak-card-title">
-            <a href="/2021/06/15/%E4%B8%A4%E9%81%93%E5%88%86%E5%9D%97/">两道分块</a>
-        </h3>
-        
-        <div class="ak-card-excerpt">
-            
-            题面:
-维护一个长度为$n$的正整数序列$a$，给定常数$m$.
-需要进行$q$次操作。一次操作为以下三个操作的一种:
-
- 1 l r:区间模$m$.即$\forall l\leq i\leq r$,将$a_i$替换为$a_i\bmod m &#x3D; a_i-m\times \lfloor \frac{a_i}{m...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/15/%E4%B8%A4%E9%81%93%E5%88%86%E5%9D%97/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-        
-<article class="ak-card ak-card--banner">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-15</span>
-        </div>
-        <h3 class="ak-card-title ak-card-title--banner">
-            <a href="/2021/06/15/SAM/">SAM</a>
-        </h3>
-        
-        <a href="/2021/06/15/SAM/" class="ak-card-banner-wrap" aria-hidden="true" tabindex="-1">
-            <img class="ak-card-banner-img" src="https://i.loli.net/2021/03/19/17XPAR8ZK4iMu2v.png" alt="" loading="lazy" decoding="async" data-cover-watch="1" />
-        </a>
-        
-        <div class="ak-card-excerpt">
-            
-            其结构包含两部分：有向单词无环图（$\texttt{DAWG}$）以及一棵树（$\texttt{parent}$树）。
-它们的节点集合相同。
-目标：最小化节点集合大小！
-DAWG$\texttt{DAWG}$是$\texttt{DAG}$，其中每个节点表示一个或多个$\texttt{S}$的子串。特别地，起始节点对应$...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/15/SAM/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-        
-<article class="ak-card">
-    <div class="ak-card-body">
-        <div class="ak-card-header">
-            <span class="ak-card-cat">POST</span>
-            <span>2021-06-15</span>
-        </div>
-        <h3 class="ak-card-title">
-            <a href="/2021/06/15/%5BCTSC2018%5D%E6%9A%B4%E5%8A%9B%E5%86%99%E6%8C%82/">[CTSC2018]暴力写挂</a>
-        </h3>
-        
-        <div class="ak-card-excerpt">
-            
-            考虑枚举$T’$中两点的$lca$,之后要做的为最大化$dep_x+dep_y-dep_{lca(x,y)}$,转化一下式子就是$\frac {dep_x+dep_y+dist_{x,y} }{2}$.那么我们考虑在边分树的每一个节点维护往左最大的$dep_x+dist_{a,x}$和往右最大的$dep_y+dist_...
-            
-        </div>
-        <div class="ak-card-footer">
-            <a class="ak-read-more" href="/2021/06/15/%5BCTSC2018%5D%E6%9A%B4%E5%8A%9B%E5%86%99%E6%8C%82/">READ MORE +</a>
-        </div>
-    </div>
-</article>
-
-    
-</div>
-
-
-<nav class="pagination" aria-label="分页">
-    <a class="page-link" href="/archives/page/4/">← 上一页</a>
-    <div class="pagination-nums">
-        
-        <a class="page-num" href="/archives/">1</a>
-        
-        <a class="page-num" href="/archives/page/2/">2</a>
-        
-        <a class="page-num" href="/archives/page/3/">3</a>
-        
-        <a class="page-num" href="/archives/page/4/">4</a>
-        
-        <a class="page-num current" href="/archives/page/5/">5</a>
-        
-        <a class="page-num" href="/archives/page/6/">6</a>
-        
-        <a class="page-num" href="/archives/page/7/">7</a>
-        
-        <a class="page-num" href="/archives/page/8/">8</a>
-        
-    </div>
-    <a class="page-link page-link-next" href="/archives/page/6/">下一页 →</a>
-</nav>
-
-
-
+    <a href="#top" class="to-top">回到顶部<svg class="icon i-up" aria-hidden="true"><use href="/art/icons.svg#up"/></svg></a>
+  </footer>
 </main>
-
-<div class="prts-fab-stack" id="prtsFabStack">
-<div class="fab-container open" id="fabContainer">
-    <div class="fab-menu">
-        <div class="fab-btn sub" id="btnTheme" title="切换环境感知">◐</div>
-        <div class="fab-btn sub" id="btnFx" title="动效与背景粒子（开/关）">✦</div>
-        <div class="fab-btn sub" id="btnMusic" title="音频终端">♫</div>
-    </div>
-    <div class="fab-btn fab-main" id="btnMain" style="transform: rotate(45deg)">⧉</div>
-    <div class="music-panel" id="musicPanel">
-    <div class="mp-header">AUDIO TERMINAL //</div>
-    <div class="mp-title" id="mpTitle">选择曲目...</div>
-    
-    <div class="mp-progress-container">
-        <span id="mpTimeCurrent">00:00</span>
-        <input type="range" class="mp-progress-bar" id="mpProgressBar" value="0" min="0" max="100">
-        <span id="mpTimeTotal">00:00</span>
-    </div>
-
-    <div class="mp-volume-row" title="音量">
-        <span class="mp-volume-label">VOL</span>
-        <input type="range" class="mp-volume-bar" id="mpVolumeBar" min="0" max="1" step="0.02" value="0.85" aria-label="音量">
-    </div>
-    
-    <div class="mp-controls">
-        <button class="mp-btn" id="mpPrev">⏮</button>
-        <button class="mp-btn play-btn" id="mpPlayPause">▶</button>
-        <button class="mp-btn" id="mpNext">⏭</button>
-    </div>
-    
-    <ul class="mp-playlist" id="mpPlaylistUI">
-        </ul>
-</div> 
-</div>
-<div class="logo-corner" id="logoCorner" aria-hidden="true">
-    <canvas id="particle-canvas"></canvas>
-</div>
-</div>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-    console.log("PRTS: System Booting...");
-
-    let hexoRoot = (document.body.getAttribute('data-hexo-root') || '/').trim();
-    if (!hexoRoot.startsWith('/')) hexoRoot = '/' + hexoRoot;
-    if (!hexoRoot.endsWith('/')) hexoRoot += '/';
-
-    const fxOff = document.documentElement.classList.contains('prts-fx-off');
-
-    (function markLowFx() {
-        if (fxOff) return;
-        const u = navigator.userAgent || '';
-        const safari = /safari/i.test(u) && !/chrome|android|crios|fxios|edgios/i.test(u);
-        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (safari || reduced) document.documentElement.classList.add('prts-lowfx');
-    })();
-
-    const prtsLowFx = document.documentElement.classList.contains('prts-lowfx');
-
-    // ================= 0. 侧栏本地搜索 =================
-    const searchInput = document.getElementById('local-search-input');
-    const searchBtn = document.getElementById('local-search-btn');
-    const searchForm = document.getElementById('sidebar-search-form');
-    const searchResults = document.getElementById('local-search-results');
-    let searchData = null;
-
-    function stripHtml(s) {
-        return (s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-    }
-
-    function escHtml(s) {
-        const d = document.createElement('div');
-        d.textContent = s == null ? '' : String(s);
-        return d.innerHTML;
-    }
-
-    function runSearch(q) {
-        if (!searchResults || !searchData) return;
-        const query = (q || '').trim().toLowerCase();
-        if (!query) {
-            searchResults.hidden = true;
-            searchResults.innerHTML = '';
-            return;
-        }
-        const hits = [];
-        for (let i = 0; i < searchData.length && hits.length < 40; i++) {
-            const item = searchData[i];
-            const title = (item.title || '').toLowerCase();
-            const body = stripHtml(item.content || '').toLowerCase();
-            if (title.includes(query) || body.includes(query)) hits.push(item);
-        }
-        searchResults.hidden = false;
-        if (!hits.length) {
-            searchResults.innerHTML = '<div class="search-empty">没有找到匹配的文章</div>';
-            return;
-        }
-        searchResults.innerHTML = hits.slice(0, 24).map(item => {
-            const u = String(item.url || '#').replace(/"/g, '');
-            const snip = escHtml(stripHtml(item.content || '').slice(0, 80));
-            const title = escHtml(item.title || '无标题');
-            return '<a class="search-hit" href="' + u + '">' + title +
-                (snip ? '<small>' + snip + '…</small>' : '') + '</a>';
-        }).join('');
-    }
-
-    fetch(hexoRoot + 'search.json', { credentials: 'same-origin' }).then(r => {
-        if (!r.ok) throw new Error('search.json');
-        return r.json();
-    }).then(data => {
-        searchData = data;
-    }).catch(() => {
-        if (searchResults) {
-            searchResults.hidden = false;
-            searchResults.innerHTML = '<div class="search-empty">搜索索引未生成，请先执行 hexo generate</div>';
-        }
-    });
-
-    let searchTimer;
-    if (searchInput) {
-        searchInput.addEventListener('input', () => {
-            clearTimeout(searchTimer);
-            searchTimer = setTimeout(() => runSearch(searchInput.value), 200);
-        });
-    }
-    if (searchForm) {
-        searchForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            runSearch(searchInput ? searchInput.value : '');
-        });
-    }
-    if (searchBtn) {
-        searchBtn.addEventListener('click', (e) => {
-            e.preventDefault();
-            runSearch(searchInput ? searchInput.value : '');
-        });
-    }
-
-    // ================= 1. UI 中枢系统 (FAB 控制) =================
-    const fabContainer = document.getElementById('fabContainer');
-    const btnMain = document.getElementById('btnMain');
-    const musicPanel = document.getElementById('musicPanel');
-
-    if (btnMain && fabContainer) {
-        btnMain.addEventListener('click', () => {
-            fabContainer.classList.toggle('open');
-            btnMain.style.transform = fabContainer.classList.contains('open') ? 'rotate(45deg)' : 'rotate(0)';
-            if (!fabContainer.classList.contains('open') && musicPanel) {
-                musicPanel.classList.remove('active');
-            }
-        });
-    }
-
-    const btnFx = document.getElementById('btnFx');
-    if (btnFx) {
-        if (fxOff) btnFx.classList.add('fab-inactive');
-        btnFx.addEventListener('click', () => {
-            try {
-                const offNow = document.documentElement.classList.contains('prts-fx-off');
-                if (offNow) {
-                    document.documentElement.classList.remove('prts-fx-off');
-                    localStorage.setItem('prts-fx', '1');
-                } else {
-                    document.documentElement.classList.add('prts-fx-off');
-                    localStorage.setItem('prts-fx', '0');
-                }
-            } catch (e) { /* ignore */ }
-            window.location.reload();
-        });
-    }
-
-    document.querySelectorAll('.game-id-copy').forEach(btn => {
-        btn.addEventListener('click', () => {
-            const t = btn.getAttribute('data-copy') || '';
-            if (!t) return;
-            navigator.clipboard.writeText(t).then(() => {
-                const o = btn.textContent;
-                btn.textContent = '✓';
-                setTimeout(() => { btn.textContent = o; }, 1200);
-            }).catch(() => {});
-        });
-    });
-
-    const btnTheme = document.getElementById('btnTheme');
-    let currentTheme = 'dark';
-    function setTheme(theme) {
-        currentTheme = theme;
-        document.body.setAttribute('data-theme', theme);
-    }
-    function autoTheme() {
-        const hour = new Date().getHours();
-        setTheme((hour >= 6 && hour < 18) ? 'light' : 'dark');
-    }
-    autoTheme();
-    if (btnTheme) btnTheme.addEventListener('click', () => { setTheme(currentTheme === 'dark' ? 'light' : 'dark'); });
-
-    // ================= 2. 音乐通讯终端 =================
-    const playlist = [
-        { name: "01. 生命流「熠曲丰碑」-2025音律联觉ver.", src: hexoRoot + "music/生命流「熠曲丰碑」-2025音律联觉.mp3" },
-        { name: "02. 櫂", src: hexoRoot + "music/ヨルシカ - 櫂.mp3" },
-        { name: "03. ヰ世界の宝石譚", src: hexoRoot + "music/ヰ世界の宝石譚.mp3" },
-        { name: "04. KAWAIIめたもる交響曲", src: hexoRoot + "music/KAWAIIめたもる交響曲.mp3" }
-    ];
-    let currentTrackIndex = 0;
-    const audio = new Audio();
-    const btnMusic = document.getElementById('btnMusic');
-    const mpPlayPause = document.getElementById('mpPlayPause');
-    const mpPlaylistUI = document.getElementById('mpPlaylistUI');
-
-    if (btnMusic && musicPanel) {
-        btnMusic.addEventListener('click', () => { musicPanel.classList.toggle('active'); });
-
-        if (mpPlaylistUI) {
-            playlist.forEach((track, index) => {
-                const li = document.createElement('li');
-                li.textContent = track.name;
-                li.onclick = () => loadTrack(index, true);
-                mpPlaylistUI.appendChild(li);
-            });
-        }
-
-        const MPK = { idx: 'prts-mp-idx', time: 'prts-mp-time', playing: 'prts-mp-playing' };
-        const MPV = 'prts-mp-volume';
-        let persistMpTimer = 0;
-
-        const mpVolumeBar = document.getElementById('mpVolumeBar');
-        function applyVolume(v) {
-            let x = parseFloat(v);
-            if (Number.isNaN(x)) x = 0.85;
-            x = Math.max(0, Math.min(1, x));
-            audio.volume = x;
-            if (mpVolumeBar) mpVolumeBar.value = String(x);
-            try { localStorage.setItem(MPV, String(x)); } catch (e) { /* ignore */ }
-        }
-        try {
-            const sv = localStorage.getItem(MPV);
-            if (sv != null && sv !== '') applyVolume(sv);
-            else applyVolume(0.85);
-        } catch (e) {
-            applyVolume(0.85);
-        }
-        if (mpVolumeBar) {
-            mpVolumeBar.addEventListener('input', () => applyVolume(mpVolumeBar.value));
-        }
-
-        function persistMp() {
-            try {
-                sessionStorage.setItem(MPK.idx, String(currentTrackIndex));
-                sessionStorage.setItem(MPK.time, String(audio.currentTime || 0));
-                sessionStorage.setItem(MPK.playing, audio.paused ? '0' : '1');
-            } catch (e) { /* ignore */ }
-        }
-
-        function loadTrack(index, autoPlay = false) {
-            if (playlist.length === 0) return;
-            currentTrackIndex = index;
-            audio.src = playlist[index].src;
-            const mpTitle = document.getElementById('mpTitle');
-            if (mpTitle) mpTitle.textContent = playlist[index].name;
-
-            if (mpPlaylistUI) {
-                const items = mpPlaylistUI.querySelectorAll('li');
-                items.forEach(item => item.classList.remove('playing'));
-                if (items[index]) items[index].classList.add('playing');
-            }
-            if (autoPlay) togglePlay(true);
-            persistMp();
-        }
-
-        function togglePlay(forcePlay = false) {
-            if (audio.paused || forcePlay) {
-                audio.play().then(() => {
-                    if (mpPlayPause) mpPlayPause.textContent = "⏸";
-                    btnMusic.classList.add('btn-playing');
-                    persistMp();
-                }).catch(() => {
-                    if (mpPlayPause) mpPlayPause.textContent = "▶";
-                    btnMusic.classList.remove('btn-playing');
-                    persistMp();
-                });
-            } else {
-                audio.pause();
-                if (mpPlayPause) mpPlayPause.textContent = "▶";
-                btnMusic.classList.remove('btn-playing');
-                persistMp();
-            }
-        }
-
-        if (mpPlayPause) mpPlayPause.addEventListener('click', () => togglePlay());
-        const mpPrev = document.getElementById('mpPrev');
-        const mpNext = document.getElementById('mpNext');
-        if (mpPrev) mpPrev.addEventListener('click', () => { let newIndex = currentTrackIndex - 1; if (newIndex < 0) newIndex = playlist.length - 1; loadTrack(newIndex, true); });
-        if (mpNext) mpNext.addEventListener('click', () => { let newIndex = currentTrackIndex + 1; if (newIndex >= playlist.length) newIndex = 0; loadTrack(newIndex, true); });
-        audio.addEventListener('ended', () => { if (mpNext) mpNext.click(); });
-
-        const mpProgressBar = document.getElementById('mpProgressBar');
-        const mpTimeCurrent = document.getElementById('mpTimeCurrent');
-        const mpTimeTotal = document.getElementById('mpTimeTotal');
-
-        function formatTime(seconds) {
-            if (isNaN(seconds)) return "00:00";
-            const m = Math.floor(seconds / 60);
-            const s = Math.floor(seconds % 60);
-            return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
-        }
-
-        audio.addEventListener('loadedmetadata', () => {
-            if (mpTimeTotal) mpTimeTotal.textContent = formatTime(audio.duration);
-            if (mpProgressBar) mpProgressBar.max = audio.duration;
-        });
-
-        let isDragging = false;
-        audio.addEventListener('timeupdate', () => {
-            if (mpTimeCurrent) mpTimeCurrent.textContent = formatTime(audio.currentTime);
-            if (!isDragging && mpProgressBar) mpProgressBar.value = audio.currentTime;
-            const t = Date.now();
-            if (t - persistMpTimer > 900) {
-                persistMpTimer = t;
-                persistMp();
-            }
-        });
-
-        audio.addEventListener('pause', persistMp);
-        audio.addEventListener('play', persistMp);
-        window.addEventListener('pagehide', persistMp);
-
-        function resumeIfUserLeftPlaying() {
-            try {
-                if (sessionStorage.getItem(MPK.playing) !== '1') return;
-                if (!audio.src) return;
-                if (audio.paused) {
-                    audio.play().then(() => {
-                        if (mpPlayPause) mpPlayPause.textContent = '⏸';
-                        btnMusic.classList.add('btn-playing');
-                    }).catch(() => {});
-                }
-            } catch (e) { /* ignore */ }
-        }
-        window.addEventListener('pageshow', () => { resumeIfUserLeftPlaying(); });
-        document.addEventListener('visibilitychange', () => {
-            if (!document.hidden) resumeIfUserLeftPlaying();
-        });
-        document.addEventListener('pointerdown', resumeIfUserLeftPlaying, { capture: true, passive: true });
-
-        if (mpProgressBar) {
-            mpProgressBar.addEventListener('mousedown', () => { isDragging = true; });
-            mpProgressBar.addEventListener('mouseup', () => { isDragging = false; audio.currentTime = mpProgressBar.value; persistMp(); });
-            mpProgressBar.addEventListener('touchstart', () => { isDragging = true; });
-            mpProgressBar.addEventListener('touchend', () => { isDragging = false; audio.currentTime = mpProgressBar.value; persistMp(); });
-        }
-
-        let restored = false;
-        try {
-            const si = sessionStorage.getItem(MPK.idx);
-            const st = sessionStorage.getItem(MPK.time);
-            const sp = sessionStorage.getItem(MPK.playing);
-            if (si != null && si !== '') {
-                const idx = parseInt(si, 10);
-                if (idx >= 0 && idx < playlist.length) {
-                    loadTrack(idx, false);
-                    const seek = parseFloat(st);
-                    const applySeek = () => {
-                        if (!isNaN(seek) && seek > 0 && audio.duration && seek < audio.duration - 0.5) {
-                            audio.currentTime = seek;
-                        }
-                    };
-                    audio.addEventListener('loadedmetadata', applySeek, { once: true });
-                    applySeek();
-                    restored = true;
-                    if (sp === '1') {
-                        const tryResume = () => { togglePlay(true); };
-                        if (audio.readyState >= 2) tryResume();
-                        else audio.addEventListener('canplay', tryResume, { once: true });
-                    }
-                }
-            }
-        } catch (e) { /* ignore */ }
-        if (!restored) loadTrack(0, false);
-    }
-
-    // ================= 3. 全屏背景飘浮粒子 =================
-    const bgCanvas = document.getElementById('global-bg-particles');
-    if (bgCanvas && !fxOff && !prtsLowFx) {
-        const bctx = bgCanvas.getContext('2d');
-        const floats = [];
-        const N = prtsLowFx ? 52 : 96;
-
-        function resizeBg() {
-            bgCanvas.width = window.innerWidth;
-            bgCanvas.height = window.innerHeight;
-        }
-        resizeBg();
-        window.addEventListener('resize', resizeBg);
-
-        for (let i = 0; i < N; i++) {
-            floats.push({
-                x: Math.random() * window.innerWidth,
-                y: Math.random() * window.innerHeight,
-                r: Math.random() * 1.65 + 0.45,
-                vx: (Math.random() - 0.5) * 0.22,
-                vy: (Math.random() - 0.5) * 0.22,
-                ph: Math.random() * Math.PI * 2,
-                a: Math.random() * 0.42 + 0.2
-            });
-        }
-
-        let bgLast = 0;
-        const bgFrameMs = prtsLowFx ? 70 : 28;
-        function tickBg(now) {
-            requestAnimationFrame(tickBg);
-            if (document.hidden) return;
-            if (now - bgLast < bgFrameMs) return;
-            bgLast = now;
-            bctx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
-            const light = document.body.getAttribute('data-theme') === 'light';
-            const t = now / 1000;
-            floats.forEach((p, i) => {
-                p.x += p.vx + Math.sin(t * 0.65 + p.ph + i) * 0.1;
-                p.y += p.vy + Math.cos(t * 0.5 + p.ph) * 0.08;
-                if (p.x < -20) p.x = bgCanvas.width + 20;
-                if (p.x > bgCanvas.width + 20) p.x = -20;
-                if (p.y < -20) p.y = bgCanvas.height + 20;
-                if (p.y > bgCanvas.height + 20) p.y = -20;
-                const alphaBoost = light ? 1.15 : 1.25;
-                bctx.fillStyle = light ? 'rgba(0,100,200,' + Math.min(1, p.a * alphaBoost) + ')' : 'rgba(0,212,255,' + Math.min(1, p.a * alphaBoost) + ')';
-                bctx.beginPath();
-                bctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                bctx.fill();
-            });
-        }
-        requestAnimationFrame(tickBg);
-    }
-
-    // ================= 4. 右下角 Logo 粒子（与 FAB 同栈） =================
-    const canvas = document.getElementById('particle-canvas');
-    const logoHolder = document.getElementById('logoCorner');
-    if (canvas && logoHolder && !fxOff) {
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        const mouse = { x: null, y: null };
-        const repelRadius = 22;
-        let trailX = null;
-        let trailY = null;
-        let prevTrailX = null;
-        let prevTrailY = null;
-
-        function initCanvas() {
-            canvas.width = logoHolder.clientWidth;
-            canvas.height = logoHolder.clientHeight;
-            trailX = trailY = prevTrailX = prevTrailY = null;
-        }
-        initCanvas();
-        window.addEventListener('resize', initCanvas);
-
-        function distParticleToSegment(px, py, ax, ay, bx, by) {
-            const abx = bx - ax;
-            const aby = by - ay;
-            const abLen2 = abx * abx + aby * aby;
-            if (abLen2 < 1e-8) {
-                const dx = px - ax;
-                const dy = py - ay;
-                const d = Math.sqrt(dx * dx + dy * dy);
-                return { d, nx: d > 1e-6 ? dx / d : 0, ny: d > 1e-6 ? dy / d : 0 };
-            }
-            let t = ((px - ax) * abx + (py - ay) * aby) / abLen2;
-            t = Math.max(0, Math.min(1, t));
-            const qx = ax + t * abx;
-            const qy = ay + t * aby;
-            const dx = px - qx;
-            const dy = py - qy;
-            const d = Math.sqrt(dx * dx + dy * dy);
-            return { d, nx: d > 1e-6 ? dx / d : 0, ny: d > 1e-6 ? dy / d : 0 };
-        }
-
-        (function trailSmoothLoop() {
-            requestAnimationFrame(trailSmoothLoop);
-            if (document.hidden || fxOff) return;
-            const rect = canvas.getBoundingClientRect();
-            if (mouse.x != null && mouse.y != null) {
-                const tx = mouse.x - rect.left;
-                const ty = mouse.y - rect.top;
-                if (trailX == null || trailY == null) {
-                    trailX = tx;
-                    trailY = ty;
-                } else {
-                    trailX += (tx - trailX) * 0.18;
-                    trailY += (ty - trailY) * 0.18;
-                }
-            }
-        })();
-
-        function sampleLogoPoints(imageData, size, threshold, step) {
-            const out = [];
-            for (let y = 0; y < size; y += step) {
-                for (let x = 0; x < size; x += step) {
-                    const i = ((y * size + x) * 4);
-                    const a = imageData[i + 3];
-                    if (a > threshold) {
-                        const r = imageData[i];
-                        const g = imageData[i + 1];
-                        const b = imageData[i + 2];
-                        out.push({ x, y, r, g, b });
-                    }
-                }
-            }
-            return out;
-        }
-
-        function downsamplePoints(points, maxN) {
-            if (points.length <= maxN) return points;
-            const step = Math.ceil(points.length / maxN);
-            const res = [];
-            for (let i = 0; i < points.length; i += step) res.push(points[i]);
-            return res;
-        }
-
-        const logoImg = new Image();
-        logoImg.src = hexoRoot + 'logo.png';
-        logoImg.onload = function () {
-            const tempCanvas = document.createElement('canvas');
-            const tempCtx = tempCanvas.getContext('2d');
-            const size = 200;
-            tempCanvas.width = size;
-            tempCanvas.height = size;
-            tempCtx.drawImage(logoImg, 0, 0, size, size);
-            const imageData = tempCtx.getImageData(0, 0, size, size).data;
-
-            const scale = Math.min(1.45, (canvas.width / size) * 0.92);
-            const blockW = size * scale;
-            const blockH = size * scale;
-            const offsetX = (canvas.width - blockW) / 2;
-            const offsetY = Math.max(8, canvas.height - blockH - 6);
-
-            const maxPts = prtsLowFx ? 1100 : 2400;
-            let pts = sampleLogoPoints(imageData, size, 200, prtsLowFx ? 3 : 2);
-            if (pts.length < 120) pts = sampleLogoPoints(imageData, size, 160, prtsLowFx ? 3 : 2);
-            pts = downsamplePoints(pts, maxPts);
-
-            class Particle {
-                constructor(px, py, cr, cg, cb) {
-                    this.x = Math.random() * canvas.width;
-                    this.y = Math.random() * canvas.height;
-                    this.baseX = px;
-                    this.baseY = py;
-                    this.cr = cr;
-                    this.cg = cg;
-                    this.cb = cb;
-                    this.density = (Math.random() * 6) + 14;
-                }
-                draw() {
-                    const k = 1.22;
-                    const rr = Math.min(255, Math.round(this.cr * k + 12));
-                    const gg = Math.min(255, Math.round(this.cg * k + 18));
-                    const bb = Math.min(255, Math.round(this.cb * k + 22));
-                    ctx.fillStyle = 'rgb(' + rr + ',' + gg + ',' + bb + ')';
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, prtsLowFx ? 1.12 : 1.32, 0, Math.PI * 2);
-                    ctx.fill();
-                }
-                updateSeg(ax, ay, bx, by, R) {
-                    const { d, nx, ny } = distParticleToSegment(this.x, this.y, ax, ay, bx, by);
-                    if (d < R && d > 1e-4) {
-                        const force = (R - d) / R;
-                        const f = force * this.density * 0.38;
-                        this.x += nx * f;
-                        this.y += ny * f;
-                    } else {
-                        this.x += (this.baseX - this.x) * 0.11;
-                        this.y += (this.baseY - this.y) * 0.11;
-                    }
-                }
-            }
-
-            particles = pts.map(p => new Particle(
-                p.x * scale + offsetX,
-                p.y * scale + offsetY,
-                p.r, p.g, p.b
-            ));
-
-            let logoLast = 0;
-            const logoFrameMs = prtsLowFx ? 48 : 22;
-            function animateLogo(now) {
-                requestAnimationFrame(animateLogo);
-                if (document.hidden) return;
-                if (now - logoLast < logoFrameMs) return;
-                logoLast = now;
-                const bx = trailX;
-                const by = trailY;
-                ctx.clearRect(0, 0, canvas.width, canvas.height);
-                if (bx == null || by == null) {
-                    particles.forEach(p => {
-                        p.x += (p.baseX - p.x) * 0.11;
-                        p.y += (p.baseY - p.y) * 0.11;
-                        p.draw();
-                    });
-                    return;
-                }
-                const ax = prevTrailX != null ? prevTrailX : bx;
-                const ay = prevTrailY != null ? prevTrailY : by;
-                prevTrailX = bx;
-                prevTrailY = by;
-                particles.forEach(p => {
-                    p.updateSeg(ax, ay, bx, by, repelRadius);
-                    p.draw();
-                });
-            }
-            requestAnimationFrame(animateLogo);
-            console.log('PRTS: Logo particles (color):', particles.length);
-        };
-        logoImg.onerror = function () {
-            console.warn('PRTS: logo.png 加载失败，跳过侧栏形状粒子');
-        };
-
-        window.addEventListener('mousemove', e => { mouse.x = e.clientX; mouse.y = e.clientY; });
-        window.addEventListener('mouseout', () => { mouse.x = null; mouse.y = null; });
-    }
-
-    // ================= 5. 代码块：复制 + 横向滚动（兼容 figure.highlight） =================
-    function enhanceCodeBlocks(root) {
-        const scope = root || document;
-        scope.querySelectorAll('.post-content figure.highlight').forEach(fig => {
-            if (fig.closest('.code-block-wrap')) return;
-            const wrap = document.createElement('div');
-            wrap.className = 'code-block-wrap';
-            const bar = document.createElement('div');
-            bar.className = 'code-toolbar';
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'code-copy-btn';
-            btn.textContent = '复制';
-            btn.addEventListener('click', () => {
-                const t = (fig.innerText || '').replace(/\n+$/, '');
-                navigator.clipboard.writeText(t).then(() => {
-                    btn.textContent = '已复制';
-                    setTimeout(() => { btn.textContent = '复制'; }, 1400);
-                }).catch(() => { btn.textContent = '失败'; });
-            });
-            bar.appendChild(btn);
-            fig.parentNode.insertBefore(wrap, fig);
-            wrap.appendChild(bar);
-            wrap.appendChild(fig);
-        });
-        scope.querySelectorAll('.post-content > pre').forEach(pre => {
-            if (pre.closest('.code-block-wrap') || pre.closest('figure.highlight')) return;
-            const wrap = document.createElement('div');
-            wrap.className = 'code-block-wrap';
-            const bar = document.createElement('div');
-            bar.className = 'code-toolbar';
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'code-copy-btn';
-            btn.textContent = '复制';
-            btn.addEventListener('click', () => {
-                const t = (pre.innerText || '').replace(/\n+$/, '');
-                navigator.clipboard.writeText(t).then(() => {
-                    btn.textContent = '已复制';
-                    setTimeout(() => { btn.textContent = '复制'; }, 1400);
-                }).catch(() => { btn.textContent = '失败'; });
-            });
-            bar.appendChild(btn);
-            pre.parentNode.insertBefore(wrap, pre);
-            wrap.appendChild(bar);
-            wrap.appendChild(pre);
-        });
-    }
-    enhanceCodeBlocks(document);
-
-    // ================= 6. 首页封面图：极端尺寸则隐藏横幅 =================
-    document.querySelectorAll('img[data-cover-watch]').forEach(img => {
-        function check() {
-            const w = img.naturalWidth;
-            const h = img.naturalHeight;
-            if (!w || !h) return;
-            const ar = h / w;
-            if (w > 4400 || h > 3200 || ar > 2.25 || ar < 0.12) {
-                const wrap = img.closest('.ak-card-banner-wrap');
-                if (wrap) wrap.style.display = 'none';
-            }
-        }
-        if (img.complete) check();
-        else img.addEventListener('load', check, { once: true });
-        img.addEventListener('error', () => {
-            const wrap = img.closest('.ak-card-banner-wrap');
-            if (wrap) wrap.style.display = 'none';
-        }, { once: true });
-    });
-});
-</script>
- 
+<dialog id="search" aria-label="搜索文章">
+  <form role="search" class="query">
+    <svg class="icon i-search" aria-hidden="true"><use href="/art/icons.svg#search"/></svg><input id="keyword" type="search" placeholder="搜索标题或正文" aria-label="关键词" autocomplete="off" autofocus>
+    <button type="button" class="close" aria-label="关闭搜索">关闭</button>
+  </form>
+  <p class="status" role="status"></p>
+  <div id="results"></div>
+</dialog>
+<dialog id="player" aria-label="音乐播放器">
+  <div class="player-heading"><svg class="icon i-music" aria-hidden="true"><use href="/art/icons.svg#music"/></svg><span>播放列表</span><button class="close" aria-label="关闭播放器"><svg class="icon i-x" aria-hidden="true"><use href="/art/icons.svg#x"/></svg></button></div>
+  <ol id="tracks"></ol>
+  <div class="seek"><time>00:00</time><input aria-label="进度" type="range" min="0" max="100" value="0" step="0.25"><time>00:00</time></div>
+  <div class="player-controls">
+    <button id="prev" aria-label="上一首"><svg class="icon i-prev" aria-hidden="true"><use href="/art/icons.svg#prev"/></svg></button>
+    <button id="play" aria-label="播放"><svg class="icon i-play" aria-hidden="true"><use href="/art/icons.svg#play"/></svg><svg class="icon i-pause" aria-hidden="true"><use href="/art/icons.svg#pause"/></svg></button>
+    <button id="next" aria-label="下一首"><svg class="icon i-next" aria-hidden="true"><use href="/art/icons.svg#next"/></svg></button>
+    <label><svg class="icon i-volume" aria-hidden="true"><use href="/art/icons.svg#volume"/></svg><input type="range" id="volume" aria-label="音量" min="0" max="1" step="0.02" value="0.85"></label>
+  </div>
+  <span role="status"></span>
+</dialog>
 </body>
 </html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>@title</title>
+<link rel="icon" href="/avatar.jpg" type="image/jpeg">
+<script>
+(() => {
+  const html = document.documentElement;
+  const hour = new Date().getHours();
+  html.dataset.theme = hour >= 6 && hour < 18 ? 'light' : 'dark';
+  try {
+    const theme = localStorage.getItem('qaq-theme');
+    if (theme === 'light' || theme === 'dark') html.dataset.theme = theme;
+    if (localStorage.getItem('prts-fx') === '0') html.classList.add('still');
+    if (localStorage.getItem('qaq-@view') === 'compact') html.classList.add('compact');
+    if (localStorage.getItem('qaq-@view') === 'full') html.classList.remove('compact');
+  } catch {}
+})();
+</script>
+<link rel="stylesheet" href="/css/style.css">
+@math
+<script defer src="/lib/blog.js"></script>
+</head>
+<body id="top" data-view="@view">
+<a href="#main" class="skip">跳到正文</a>
+<div class="landscape" aria-hidden="true"></div>
+<header class="sky">
+  <div class="identity">
+    <a href="/about/" aria-label="snowsant 的自述" class="portrait"><img src="/avatar.jpg" width="36" height="36" alt=""></a>
+    <a href="/" class="brand">QAQ</a><a href="/about/" class="signature">snowsant</a>
+  </div>
+  <nav class="menu" aria-label="主导航">@nav</nav>
+  <div class="tools">
+    <button id="open-search" aria-label="搜索文章" title="搜索文章 ( / )" aria-haspopup="dialog" aria-controls="search" aria-keyshortcuts="/">@i-search<span>搜索</span></button>
+    <span class="divider"></span>
+    <button id="open-player" aria-label="音乐播放器" title="音乐播放器" aria-haspopup="dialog" aria-controls="player">@i-music</button>
+    <button id="effects" aria-label="星光动效" title="星光动效" aria-pressed="true">@i-stars</button>
+    <button id="theme" aria-label="切换昼夜" title="切换昼夜">@i-moon@i-sun</button>
+  </div>
+</header>
+<main id="main" class="paper" tabindex="-1">
+  <div class="mist" aria-hidden="true"><div></div></div>
+@content
+  <footer class="colophon">
+    <span>© snowsant</span>
+    <div class="contacts">
+      @contacts
+      <a href="/comments/">留言</a>
+    </div>
+    <a href="#top" class="to-top">回到顶部@i-up</a>
+  </footer>
+</main>
+<dialog id="search" aria-label="搜索文章">
+  <form role="search" class="query">
+    @i-search<input id="keyword" type="search" placeholder="搜索标题或正文" aria-label="关键词" autocomplete="off" autofocus>
+    <button type="button" class="close" aria-label="关闭搜索">关闭</button>
+  </form>
+  <p class="status" role="status"></p>
+  <div id="results"></div>
+</dialog>
+<dialog id="player" aria-label="音乐播放器">
+  <div class="player-heading">@i-music<span>播放列表</span><button class="close" aria-label="关闭播放器">@i-x</button></div>
+  <ol id="tracks"></ol>
+  <div class="seek"><time>00:00</time><input aria-label="进度" type="range" min="0" max="100" value="0" step="0.25"><time>00:00</time></div>
+  <div class="player-controls">
+    <button id="prev" aria-label="上一首">@i-prev</button>
+    <button id="play" aria-label="播放">@i-play@i-pause</button>
+    <button id="next" aria-label="下一首">@i-next</button>
+    <label>@i-volume<input type="range" id="volume" aria-label="音量" min="0" max="1" step="0.02" value="0.85"></label>
+  </div>
+  <span role="status"></span>
+</dialog>
+</body>
+</html>
