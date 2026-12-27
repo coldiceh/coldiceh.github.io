@@ -20,13 +20,17 @@
   } catch {}
 })();
 </script>
-<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/style.css?v=shu">
 
-<script defer src="/lib/blog.js"></script>
+<script defer src="/lib/blog.js?v=shu"></script>
 </head>
 <body id="top" data-view="post">
 <a href="#main" class="skip">跳到正文</a>
 <div class="landscape" aria-hidden="true"></div>
+<div class="shu" aria-hidden="true">
+  <img src="/logo.png" alt="" width="533" height="468">
+  <canvas id="particle-canvas"></canvas>
+</div>
 <header class="sky">
   <div class="identity">
     <a href="/about/" aria-label="snowsant 的自述" class="portrait"><img src="/avatar.jpg" width="36" height="36" alt=""></a>
@@ -37,7 +41,7 @@
     <button id="open-search" aria-label="搜索文章" title="搜索文章 ( / )" aria-haspopup="dialog" aria-controls="search" aria-keyshortcuts="/"><svg class="icon i-search" aria-hidden="true"><use href="/art/icons.svg#search"/></svg><span>搜索</span></button>
     <span class="divider"></span>
     <button id="open-player" aria-label="音乐播放器" title="音乐播放器" aria-haspopup="dialog" aria-controls="player"><svg class="icon i-music" aria-hidden="true"><use href="/art/icons.svg#music"/></svg></button>
-    <button id="effects" aria-label="星光动效" title="星光动效" aria-pressed="true"><svg class="icon i-stars" aria-hidden="true"><use href="/art/icons.svg#stars"/></svg></button>
+    <button id="effects" aria-label="星光与黍泡泡动效" title="星光与黍泡泡动效" aria-pressed="true"><svg class="icon i-stars" aria-hidden="true"><use href="/art/icons.svg#stars"/></svg></button>
     <button id="theme" aria-label="切换昼夜" title="切换昼夜"><svg class="icon i-moon" aria-hidden="true"><use href="/art/icons.svg#moon"/></svg><svg class="icon i-sun" aria-hidden="true"><use href="/art/icons.svg#sun"/></svg></button>
   </div>
 </header>

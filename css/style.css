@@ -94,6 +94,26 @@ small { color: var(--muted); font-size: 13px; }
   pointer-events: none;
   background: var(--water) var(--sky) center 34% / cover no-repeat;
 }
+.shu {
+  position: fixed;
+  z-index: 1;
+  right: clamp(12px, 2.3vw, 60px);
+  bottom: 9px;
+  width: min(22vw, 46vh, 348px);
+  aspect-ratio: 1;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 3px 12px #0c23485c);
+}
+.shu img, .shu canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.shu img { object-fit: contain; padding: 4%; }
+.shu:not(.particles) canvas, .shu.particles img { visibility: hidden; }
+@media (max-width: 1300px) {
+  .shu { width: min(46vh, 50vw - 360px); right: 15px; }
+}
+@media (max-width: 1050px) {
+  .shu { width: min(46vh, 16vw); right: 1vw; }
+}
 .sky {
   position: relative;
   z-index: 1;
@@ -568,6 +588,7 @@ input[type="range"] { height: 24px; min-width: 0; margin: 0; cursor: pointer; ac
   .entry-body { margin-left: 23px; }
 }
 @media (max-width: 899px) {
+  .shu { position: absolute; right: 4vw; bottom: 6px; width: min(46vw, 225px); }
   html { background: var(--paper); }
   body { background: var(--fog) center top / 940px auto; }
   .landscape {
@@ -692,7 +713,7 @@ input[type="range"] { height: 24px; min-width: 0; margin: 0; cursor: pointer; ac
 }
 @media print {
   html, body { background: white; color: black; }
-  .sky, .mist, .landscape, .colophon, .nearby, .post-comments, .code-toolbar, body::after { display: none; }
+  .sky, .mist, .landscape, .shu, .colophon, .nearby, .post-comments, .code-toolbar, body::after { display: none; }
   .paper { width: auto; margin: 0; padding: 0; }
   .post-content pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 }
